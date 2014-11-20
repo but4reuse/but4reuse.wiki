@@ -24,6 +24,9 @@ Open the ArtefactModel editor and right click the ArtefactModel element -> Featu
 ### Launch feature location
 Open the FeatureList editor and right click the FeatureList element -> Feature location
 
+### Launch constraints discovery
+Window -> Show view -> Others -> BUT4Reuse -> Constraints discovery. Then click on the action of this view.
+
 ### Change similarity thresholds
 Window -> Preferences -> BUT4Reuse -> Similarity
 
