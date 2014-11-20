@@ -8,8 +8,8 @@ Welcome to the BUT4Reuse wiki!
 
 * [**Developer manual**](DeveloperManual): How to create a new Adapter for an Artefact type, and how to contribute algorithms and visualisations.
 
-* [**FeatureIDE extension for import/export**](FeatureIDE): Variability modeling tool extension
-
 Others
+
+[**_FeatureIDE extension for import/export_**](FeatureIDE): Variability modeling tool extension for importing feature models and more.
 
 [**_Research publications_**](Publications): Using BUT4Reuse
