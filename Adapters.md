@@ -20,6 +20,4 @@ org.but4reuse.adapters.csv
 org.but4reuse.adapters.requirements
 
 ### Eclipse installations adapter
-org.but4reuse.adapters.eclipse
-
-Developed in this [fork](https://github.com/MDiana/but4reuse)
+org.but4reuse.adapters.eclipse -> Developed in this [fork](https://github.com/MDiana/but4reuse)
