@@ -1,4 +1,4 @@
-Welcome to the but4reuse wiki!
+Welcome to the BUT4Reuse wiki!
 
 [Installation  instructions](Installation)
 
