@@ -14,8 +14,3 @@ Open the ArtefactModel editor and right click the ArtefactModel element -> Featu
 
 ### Launch feature location
 Open the FeatureList editor and right click the FeatureList element -> Feature  location
-
-## Import/Export functionality
-### Import from FeatureIDE
-We will import the features and their associations to configurations in the BUT4Reuse models:
-Create a FeatureList model. Create an ArtefactModel. Right click anywhere in the FeatureList editor -> Load Resource... and load the ArtefactModel. Then, right click the FeatureList element -> Import FeatureIDE. Select the FeatureIDE feature model.
