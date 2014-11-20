@@ -1,4 +1,7 @@
 Welcome to the but4reuse wiki!
 
-[Installation](Installation instructions)
+[Installation  instructions](Installation)
+
+[User manual](UserManual)
+
 
