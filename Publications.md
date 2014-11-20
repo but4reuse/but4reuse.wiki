@@ -1,1 +1,7 @@
+### EMF Models adapter
 Jabier Martinez, Tewfik Ziadi, Jacques Klein, and Yves Le Traon. **Identifying and Visualising Commonality and Variability in Model Variants**, ECMFA - European Conference on Modeling Foundations and Applications, LNCS Springer, 2014 [\[BibTex\]](http://dblp.uni-trier.de/rec/bibtex/conf/ecmdafa/MartinezZKT14) [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/ECMFA2014_Preprint.pdf)
+
+### FRoGs visualisation paradigm
+For the moment, BUT4Reuse allows to export to FRoGs (full integration planned).
+
+Jabier Martinez, Tewfik Ziadi, Raul Mazo, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon. **Feature Relations Graphs: A Visualisation Paradigm for Feature Constraints in Software Product Lines**, VISSOFT - IEEE Working Conference on Software Visualization, IEEE Computer Society, 2014 [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/files/vissoft2014.pdf)
