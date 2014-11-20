@@ -12,4 +12,4 @@ Others
 
 [**_FeatureIDE extension for import/export_**](FeatureIDE): Variability modeling tool extension for importing feature models and more.
 
-[**_Research publications_**](Publications): Using BUT4Reuse
+[**_Research publications_**](Publications): About Bottom-Up Technologies for Reuse
