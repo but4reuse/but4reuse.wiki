@@ -10,6 +10,8 @@ org.but4reuse.adapters.sourcecode
 ### EMF models
 org.but4reuse.adapters.emf
 
+Related documentation can be found as [research publication](Publications).
+
 ### Images
 org.but4reuse.adapters.images
 
