@@ -30,8 +30,18 @@ Open the FeatureList editor and right click the FeatureList element -> Feature l
 ### Launch constraints discovery
 Window -> Show view -> Others -> BUT4Reuse -> Constraints discovery. Then click on the action of this view.
 
+### Construct a Block or a set of Blocks together
+In the Visualiser Menu view, select one Block (or a set), then click in the Construct action in the same view and introduce an output URI.
+
+### Construct a set of Blocks separately
+In the Visualiser Menu view, select a set of Blocks, then click in the Construct Separately action in the same view and introduce an output URI. The Blocks will be constructed in separated folders. Each folder will have the corresponding Block name.
+
 ### Change similarity thresholds
 Window -> Preferences -> BUT4Reuse -> Similarity
 
 ### Selecting Block identification algorithm
 Window -> Preferences -> BUT4Reuse -> Block identification
+
+### Visualising with the Visualiser
+The Visualiser is one of the visualisation paradigms in BUT4Reuse. To show them first, make sure that they are visible. Window -> Show view -> Other... -> Visualiser -> Visualiser and Visualiser Menu. After this, in
+Window -> Preferences -> Visualiser you can select your visualisation.
