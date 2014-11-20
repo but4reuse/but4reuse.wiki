@@ -2,7 +2,7 @@ Welcome to the BUT4Reuse wiki!
 
 * [**Installation  instructions**](Installation): Proceed with the installation
 
-* [**User manual**](UserManual): From the basics to BUT4Reuse operations and preferences
+* [**User manual**](UserManual): How to identify commonality and variability, how to perform feature identification and location, how to perform constraints discovery, how to change BUT4Reuse preferences.
 
 * [**Available Adapters**](Adapters): Ready to use support for several Artefact types
 
@@ -12,4 +12,4 @@ Welcome to the BUT4Reuse wiki!
 
 Others
 
-[**Publications**](Publications): List of publications using BUT4Reuse
+[**_Research publications_**](Publications): Using BUT4Reuse
