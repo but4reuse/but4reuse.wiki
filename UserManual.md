@@ -18,6 +18,9 @@ File -> New... -> Other... -> BUT4Reuse -> FeatureList. Right click the FeatureL
 To be able to reference artefacts from the features, right click in the editor -> Load Resource... and select the ArtefactModel. Now, it is possible to select the artefacts in the implementedIn property of the features.
 
 ## BUT4Reuse operations
+### Identifying commonality and variability
+See Launch feature identification
+
 ### Launch feature identification
 Open the ArtefactModel editor and right click the ArtefactModel element -> Feature identification
 
