@@ -4,4 +4,5 @@ Welcome to the BUT4Reuse wiki!
 
 [User manual](UserManual)
 
+[FeatureIDE extension for import/export](FeatureIDE)
 
