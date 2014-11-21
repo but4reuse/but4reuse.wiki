@@ -57,6 +57,10 @@ Block 0 | Block 1 | Block 2 | Block 3 | Block 4 | Block 5 | Block 6
 
 You can further play and create a new artefact variant by composing the identified Blocks. For this, in the Visualiser Menu View, deselect all the Blocks but keep checked Block 0, 1, 5 and 6. Then click in the "Construct" action and introduce the URI of the project again.
 
+New composed variant |
+----|
+![NewVariant](https://dl.dropboxusercontent.com/u/9351006/tutorial1/new.png)|
+
 ### Constraints discovery
 1. Window -> Show View -> Other... -> BUT4Reuse -> Constraints discovery
 1. Click on the action of this View to launch the Binary-Relation Constraints discovery algorithm
