@@ -38,6 +38,7 @@ We can see how each image is decomposed in Pixel elements containing its positio
 1. In the ArtefactModel editor, select the ArtefactModel element (the root) and select "Feature identification".
 1. Again, we will be asked for the Adapter to use and we will select only the Images adapter. Click OK.
 
+![featureidentification](https://dl.dropboxusercontent.com/u/9351006/tutorial1/featureidentification.png)
 
 ### Visualisations
 The results of the analysis are ready for inspection after launching feature identification
@@ -45,6 +46,8 @@ The results of the analysis are ready for inspection after launching feature ide
 1. In Preferences -> Visualiser -> Check the Blocks on Artefacts. Then the Visualiser Menu will show 7 Blocks (0 to 6) identified. And the Visualiser will show 4 bars corresponding to the 4 image variants. Each of the bars have the colors associated to it. We can see how Block 0 (in white) appears in all the 4 images. So this is the common part.
 1. Click in the header of any of the 4 bars to show the Elements of a variant enriched with the Block color associated to each of the Elements.
 1. You can click also in the "Show Elements" of the Visualiser Menu View to show the Elements of each Block.
+
+![blocksonartefacts](https://dl.dropboxusercontent.com/u/9351006/tutorial1/blocksonartefacts.png)
 
 In the case of images, we cannot guess what is the meaning of these Elements until we don't see the pixels themselves in an image. So we will construct the Blocks.
 
