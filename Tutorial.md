@@ -9,10 +9,11 @@ At the end of the tutorial you will learn how to use BUT4Reuse to
 ### The artefact variants
 Here we have four images created through the **_copy-paste-modify_** reuse paradigm. Credits of these images used here only for research purposes: http://deco-kun.deviantart.com/art/Hikari-Yagami-all-outfits-in-Pixel-304142452. Hikari Yagami belongs to Akiyoshi Hong and Toei Animation.
 
-![Variant1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/1.png)
-![Variant1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/2.png)
-![Variant1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/3.png)
-![Variant1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/4.png)
+Variant 1 | Variant 2 | Variant 3 | Variant 4
+----|------|------|----
+![Variant1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/1.png) | ![Variant2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/2.png)  | ![Variant3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/3.png) | ![Variant4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/4.png)
+
+We use images as illustrative example but it can be source code, requirements, configurations files etc.
 
 Download them in your computer by right click -> Save image as...
 
@@ -50,6 +51,12 @@ In the case of images, we cannot guess what is the meaning of these Elements unt
 ### Construction
 1. In the Visualiser Menu View -> Construct separately action. Introduce the URI of the project that you created by replacing "projectname" with your project name. And click OK. A folder will be created for each of the blocks. Open the generated png images to see their content.
 
+Block 0 | Block 1 | Block 2 | Block 3 | Block 4 | Block 5 | Block 6
+----|------|------|------|------|------|----
+![block0](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block0.png)| ![block1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block1.png)| ![block2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block2.png)| ![block3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block3.png)| ![block4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block4.png)| ![block5](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block5.png)| ![block6](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block6.png)
+
+You can further play and create a new artefact variant by composing the identified Blocks. For this, in the Visualiser Menu View, deselect all the Blocks but keep checked Block 0, 1, 5 and 6. Then click in the "Construct" action and introduce the URI of the project again.
+
 ### Constraints discovery
 1. Window -> Show View -> Other... -> BUT4Reuse -> Constraints discovery
 1. Click on the action of this View to launch the Binary-Relation Constraints discovery algorithm
@@ -62,4 +69,3 @@ The results will be:
 * Block 3 mutually excludes Block 6
 * Block 4 mutually excludes Block 5
 * Block 4 mutually excludes Block 6
-
