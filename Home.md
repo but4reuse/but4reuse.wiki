@@ -6,6 +6,8 @@ Welcome to the BUT4Reuse wiki!
 
 * [**User manual**](UserManual): How to identify commonality and variability, how to perform feature identification and location, how to perform constraints discovery, how to construct reusable assets, how to change BUT4Reuse preferences.
 
+* [**Download Examples**](Examples): Download prepared examples of variants
+
 * [**Available Adapters**](Adapters): Ready to use support for several Artefact types
 
 * [**Extensions development**](ExtensionsManual): How to create a new Adapter for an Artefact type, and how to contribute algorithms and visualisations.
