@@ -1,14 +1,5 @@
-### New Adapter for an Artefact type
-plugin.xml -> Extensions -> org.but4reuse.adapters
+One way to contribute is developing new extensions:
 
-Learn by examples by looking at [existing ones](Adapters)
+[**Extensions development**](ExtensionsManual): How to create a new Adapter for an Artefact type, and how to contribute algorithms and visualisations.
 
-### New Block identification algorithm
-plugin.xml -> Extensions -> org.but4reuse.blockidentification
-
-Learn by examples by looking at package org.but4reuse.blockidentification.impl
-
-### New visualisation
-plugin.xml -> Extensions -> org.but4reuse.visualisation
-
-Learn by examples by looking at package org.but4reuse.visualisaiton plugin
+For contributions create a fork of this repository. Learn [here how to Fork a repository](https://help.github.com/articles/fork-a-repo/), then, when the functionality is ready you may want to do Pull request to integrate your contributions to the official repository. Learn [here how to create a Pull request](https://help.github.com/articles/using-pull-requests/)
