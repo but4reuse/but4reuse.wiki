@@ -12,6 +12,8 @@ Welcome to the BUT4Reuse wiki!
 
 Others
 
+[**_Contributing to the source code_**](DeveloperManual): How to contribute to BUT4Reuse core.
+
 [**_FeatureIDE extension for import/export_**](FeatureIDE): Variability modeling tool extension for importing feature models and more.
 
 [**_Research publications_**](Publications): About Bottom-Up Technologies for Reuse
