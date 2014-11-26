@@ -10,6 +10,6 @@ https://github.com/but4reuse/site/raw/master/org.but4reuse.site
  - The Requirements adapter is only available for the moment with option 2, because of the file size of its used library.
 
 ### Option 2. Launch it from the source code
-- Download BUT4Reuse plugins, use git to get them, this way you will be able to get the frequent updates.
+- Download BUT4Reuse plugins, use git to get them. Clone URL https://github.com/but4reuse/but4reuse.git , this way you will be able to get the frequent updates.
 - Launch the source code (Right click in project, Run as -> Eclipse Application) and a new eclipse will open containing the BUT4Reuse tool
 
