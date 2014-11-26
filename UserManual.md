@@ -45,3 +45,8 @@ Window -> Preferences -> BUT4Reuse -> Block identification
 ### Visualising with the Visualiser
 The Visualiser is one of the visualisation paradigms in BUT4Reuse. To show them first, make sure that they are visible. Window -> Show view -> Other... -> Visualiser -> Visualiser and Visualiser Menu. After this, in
 Window -> Preferences -> Visualiser you can select your visualisation.
+
+## Others
+
+### Uninstall
+Help -> About Eclipse -> Installation details -> Installed software, then select the features starting with BUT4Reuse and click Uninstall
