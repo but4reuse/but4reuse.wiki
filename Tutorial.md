@@ -22,7 +22,7 @@ Download them in your computer by right click -> Save image as...
 1. BUT4Reuse has its own Eclipse perspective that will automatically show the relevant Views. Select the BUT4Reuse perspective: Window -> Select perspective -> Other... -> BUT4Reuse
 1. Create a project: File -> New -> Project -> General -> Project. Put the name that you want, for example "imagesTutorial"
 1. Create an ArtefactModel: File -> New -> ArtefactModel. Put the name that you want, for example, imagesArtefactModel.artefactmodel
-1. The created ArtefactModel will be opened in its editor. Now, you can directly drag and drop the images you downloaded in this editor. In the Eclipse Properties View, when you select an Artefact you will see that the Artefact URI will make the reference to the image itself.
+1. The created ArtefactModel will be opened in its editor. Now, you can directly drag and drop the images you downloaded in this editor. You also have the Window -> Show view -> Other -> Input Drop view to drop the variants. In the Eclipse Properties View, when you select an Artefact you will see that the Artefact URI will make the reference to the image itself.
 
 You have already defined the artefact variants under analysis, so everything is ready.
 
