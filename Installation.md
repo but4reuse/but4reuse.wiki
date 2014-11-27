@@ -7,7 +7,7 @@ http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
  - Help -> Install new Software -> Add, then put a name, for example BUT4Reuse, and in the location add this URL
 https://github.com/but4reuse/site/raw/master/org.but4reuse.site
  - Then click OK and select the features that you want to install
- - The Requirements adapter is only available for the moment with option 2, because of the file size of its used library.
+ - The _Source Code and Requirements adapter_ is only available for the moment with option 2, because of the file size of the used libraries.
 
 ### Option 2. Launch it from the source code
 - Download BUT4Reuse plugins, use git to get them. Clone URL https://github.com/but4reuse/but4reuse.git , this way you will be able to get the frequent updates.
