@@ -29,3 +29,8 @@ Requires [ProR, Eclipse Requirements Management Framework](http://eclipse.org/rm
 
 ### Eclipse installations adapter
 org.but4reuse.adapters.eclipse -> Developed in this [fork](https://github.com/MDiana/but4reuse)
+
+### Graphs adapter
+org.but4reuse.adapters.graphs
+
+Uses [Blueprints Tinkerpop](http://blueprints.tinkerpop.com) but we embedded the library in the plugin
