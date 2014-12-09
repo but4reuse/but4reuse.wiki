@@ -1,4 +1,4 @@
-BUT4Reuse is built on Eclipse. Tested on Eclipse Kepler.
+BUT4Reuse is built on Eclipse. Tested on Eclipse Kepler (4.3) and Juno (4.2).
 
 - Download eclipse kepler modeling distribution
 http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
