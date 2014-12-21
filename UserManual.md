@@ -33,7 +33,7 @@ Open the FeatureList editor and right click the FeatureList element -> Feature l
 Window -> Show view -> Others -> BUT4Reuse -> Constraints discovery. Then click on the action of this view.
 
 ### Construct a Block or a set of Blocks together
-In the Visualiser Menu view, select one Block (or a set), then click in the Construct action in the same view and introduce an output URI.
+In the Visualiser Menu view, select one Block (or a set), then click in the Construct action in the same view and introduce an output URI. Example of URI platform:/resource/projectName/ Replace projectName with the name of an existing project.
 
 ### Construct a set of Blocks separately
 In the Visualiser Menu view, select a set of Blocks, then click in the Construct Separately action in the same view and introduce an output URI. The Blocks will be constructed in separated folders. Each folder will have the corresponding Block name.
