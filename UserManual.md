@@ -33,7 +33,7 @@ Open the FeatureList editor and right click the FeatureList element -> Feature l
 Window -> Show view -> Others -> BUT4Reuse -> Constraints discovery. Then click on the action of this view.
 
 ### Construct a Block or a set of Blocks together
-In the Visualiser Menu view, select one Block (or a set), then click in the Construct action in the same view and introduce an output URI. Example of URI platform:/resource/projectName/ Replace projectName with the name of an existing project.
+In the Visualiser Menu view, select one Block (or a set), then click in the Construct action in the same view and introduce an output URI. The default URI that appears is _platform:/resource/projectName/_ where you will have to replace _projectName_ with the name of an existing project in your Eclipse. To create a project, click on File -> New -> Other -> General -> Project. You can also introduce an absolute path as a default URI using the _file_ protocol. For example, in Windows, _file:/C:/myOutputFolder/_.
 
 ### Construct a set of Blocks separately
 In the Visualiser Menu view, select a set of Blocks, then click in the Construct Separately action in the same view and introduce an output URI. The Blocks will be constructed in separated folders. Each folder will have the corresponding Block name.
