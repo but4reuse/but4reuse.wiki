@@ -78,7 +78,8 @@ The results will be:
 * Block 4 mutually excludes Block 6
 
 ### Exercise
-Add a new variant to the artefact model
-New variant |
+Add a new variant to the artefact model and repeat the process
+
+Variant 5 |
 ----|
 ![Variant](https://dl.dropboxusercontent.com/u/9351006/tutorial1/5.png)|
