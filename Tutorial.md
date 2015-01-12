@@ -76,3 +76,9 @@ The results will be:
 * Block 3 mutually excludes Block 6
 * Block 4 mutually excludes Block 5
 * Block 4 mutually excludes Block 6
+
+### Exercise
+Add a new variant to the artefact model
+New variant |
+----|
+![Variant](https://dl.dropboxusercontent.com/u/9351006/tutorial1/5.png)|
