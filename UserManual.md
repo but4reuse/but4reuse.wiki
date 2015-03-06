@@ -48,6 +48,9 @@ Window -> Preferences -> BUT4Reuse -> Block identification
 The Visualiser is one of the visualisation paradigms in BUT4Reuse. To show them first, make sure that they are visible. Window -> Show view -> Other... -> Visualiser -> Visualiser and Visualiser Menu. After this, in
 Window -> Preferences -> Visualiser you can select your visualisation.
 
+### Change Block name
+Select the block or the blocks in the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Show Elements action (Magnifier icon). There is a text box to change the block name.
+
 ## Others
 
 ### Uninstall
