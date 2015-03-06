@@ -49,7 +49,10 @@ The Visualiser is one of the visualisation paradigms in BUT4Reuse. To show them 
 Window -> Preferences -> Visualiser you can select your visualisation.
 
 ### Change Block name
-Select the block or the blocks in the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Show Elements action (Magnifier icon). There is a text box to change the block name.
+Select the block or the blocks in the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Show Elements action (Magnifier icon). There is a text box to change the block name. After this all the visualisations will be updated automatically.
+
+### Graph visualisation
+After launching feature identification or location, a graphml file is created in the folder of the artefactmodel. This graph format can be opened for example with http://gephi.github.io/. The graph nodes are the elements and the edges are the dependencies. Both nodes and edges have labels and properties to ease filtering and selecting.
 
 ## Others
 
