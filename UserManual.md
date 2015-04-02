@@ -38,6 +38,9 @@ In the Visualiser Menu view, select one Block (or a set), then click in the Cons
 ### Construct a set of Blocks separately
 In the Visualiser Menu view, select a set of Blocks, then click in the Construct Separately action in the same view and introduce an output URI. The Blocks will be constructed in separated folders. Each folder will have the corresponding Block name.
 
+### Reconstruct all artefacts
+In the Visualiser view (Window -> Show view -> Other... -> Visualiser -> Visualiser) there is a button to automatically reconstruct all the artefacts based on the information of the blocks. It can be used to check if the reconstruction corresponds to the original artefacts.
+
 ### Change similarity thresholds
 Window -> Preferences -> BUT4Reuse -> Similarity
 
@@ -60,7 +63,8 @@ Select the blocks in the Visualiser Menu (Window -> Show view -> Other... -> Vis
 ### Graph visualisation
 After launching feature identification or location, a graphml file is created in the folder of the artefactmodel. This graph format can be opened for example with http://gephi.github.io/. The graph nodes are the elements and the edges are the dependencies. Both nodes and edges have labels and properties to ease filtering and selecting.
 
-## Others
+### Feature model synthesis
+In the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Create Feature model action (the tree). Select the output folder and a feature model will be created for each of the registered feature model synthesis algorithms.
 
 ### Uninstall
 Help -> About Eclipse -> Installation details -> Installed software, then select the features starting with BUT4Reuse and click Uninstall
