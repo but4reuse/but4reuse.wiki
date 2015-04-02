@@ -44,12 +44,18 @@ Window -> Preferences -> BUT4Reuse -> Similarity
 ### Selecting Block identification algorithm
 Window -> Preferences -> BUT4Reuse -> Block identification
 
+### Selecting Constraints discovery algorithms
+Window -> Preferences -> BUT4Reuse -> Constraints discovery
+
 ### Visualising with the Visualiser
 The Visualiser is one of the visualisation paradigms in BUT4Reuse. To show them first, make sure that they are visible. Window -> Show view -> Other... -> Visualiser -> Visualiser and Visualiser Menu. After this, in
 Window -> Preferences -> Visualiser you can select your visualisation.
 
 ### Change Block name
 Select the block or the blocks in the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Show Elements action (Magnifier icon). There is a text box to change the block name. After this all the visualisations will be updated automatically.
+
+### Merge Blocks
+Select the blocks in the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Merge Selected Blocks action. After this all the visualisations will be updated automatically.
 
 ### Graph visualisation
 After launching feature identification or location, a graphml file is created in the folder of the artefactmodel. This graph format can be opened for example with http://gephi.github.io/. The graph nodes are the elements and the edges are the dependencies. Both nodes and edges have labels and properties to ease filtering and selecting.
