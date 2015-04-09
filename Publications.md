@@ -7,4 +7,4 @@ For the moment, BUT4Reuse allows to export to FRoGs (full integration planned).
 Jabier Martinez, Tewfik Ziadi, Raul Mazo, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon. **Feature Relations Graphs: A Visualisation Paradigm for Feature Constraints in Software Product Lines**, VISSOFT - IEEE Working Conference on Software Visualization, IEEE Computer Society, 2014 [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/files/vissoft2014.pdf)
 
 ### Other usages: Feature location in single systems
-Jabier Martinez, Jan Malburg, Tewfik Ziadi and Goerschwin Fey. **Towards analysing feature locations through testing traces with BUT4Reuse**, DUHDe 2015, Design Automation for Understanding Hardware Designs, associated with DATE, 2015 [(Accepted, to be presented)](http://www.informatik.uni-bremen.de/duhde/2015/#program)
+Jabier Martinez, Jan Malburg, Tewfik Ziadi and Goerschwin Fey. **Towards analysing feature locations through testing traces with BUT4Reuse**, DUHDe 2015, Design Automation for Understanding Hardware Designs, associated with DATE, 2015
