@@ -3,3 +3,6 @@
 
 ### Image variants
 Check [Quick start Tutorial](Tutorial).
+
+### Banking System UML model variants
+[Download](https://dl.dropboxusercontent.com/u/9351006/examples/bankingSystemsUML.zip): This example contains 3 variants of UML models regarding a Banking system.
