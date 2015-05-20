@@ -6,7 +6,7 @@ Welcome to the BUT4Reuse wiki!
 
 * [**User manual**](UserManual): How to identify commonality and variability, how to perform feature identification and location, how to perform constraints discovery, how to construct reusable assets, how to change BUT4Reuse preferences.
 
-* [**CVL Extractor Tutorial**](CVLExtractorUserManual): How to automatically get a CVL model after feature identification on model variants.
+* [**CVL Extractor Tutorial**](CVLExtractorTutorial): How to automatically get a CVL model after feature identification on model variants.
 
 * [**Download variant examples**](Examples): To be used as example of BUT4Reuse functionalities
 
