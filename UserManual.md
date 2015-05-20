@@ -70,7 +70,7 @@ In the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visuali
 This model is the one that is internally managed by the tool. It can be serialized but for the moment is only for tool debugging purposes. In the Visualiser Menu (Window -> Show view -> Other... -> Visualiser -> Visualiser Menu) and then click on the Serialize Analysis model button. Select the output folder for a new adaptedmodel file.
 
 ### CVL Extractor
-See the CVL Extractor tutorial. [CVLExtractorTutorial](CVL Extractor tutorial)
+See the [CVL Extractor tutorial](CVLExtractorTutorial).
 
 ### Uninstall
 Help -> About Eclipse -> Installation details -> Installed software, then select the features starting with BUT4Reuse and click Uninstall
