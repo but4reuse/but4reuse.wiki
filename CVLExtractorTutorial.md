@@ -2,7 +2,7 @@
 1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip)
 1. Download the Banking system UML model variants project from our examples [(Examples)](Examples) and import the project in BUT4Reuse. The project contains an ArtefactModel that groups the three variants for the analysis.
 
-[Video: How to import the project and analyze, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.htm)
+[Video: How to import the project and analyze, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.swf)
 
 1. Perform the Feature Identification action from the ArtefactModel [(UserManual)](UserManual)
 1. In the Visualiser Menu view, there is a button to extract CVL. Click on it and select an output URI. The BaseModel.uml and the CVL model will be created.
