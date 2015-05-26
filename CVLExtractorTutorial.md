@@ -2,11 +2,11 @@
 1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip)
 1. Download the Banking system UML model variants project from our examples [(Examples)](Examples) and import the project in BUT4Reuse. The project contains an ArtefactModel that groups the three variants for the analysis.
 
-[Video: How to import the project and analyze, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.htm)
+[Video: How to import the project and analyze, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.swf)
 
 1. Perform the Feature Identification action from the ArtefactModel [(UserManual)](UserManual)
 
-[Video: Feature identification and structural constraints discovery](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_2.htm)
+[Video: Feature identification and structural constraints discovery](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_2.swf)
 
 1. In the Visualiser Menu view, there is a button to extract CVL. Click on it and select an output URI. The BaseModel.uml and the CVL model will be created.
 1. Use the extracted Model-based Product Line to derive models following the [CVL Tool user guide](http://www.omgwiki.org/variability/lib/exe/fetch.php?id=cvl_tool_from_sintef&cache=cache&media=cvl1.2_user_guide.pdf) Note: BUT4Reuse and CVL Extractor is based on Eclipse Kepler for generating the BaseModel and the CVL model. However, the CVL Tool functionality for derivation it does not seem to be compatible with Eclipse Kepler. Once extracted from CVL Extractor, import the BaseModel and CVL model in an [Eclipse Helios SR2](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools-includes-incubating-components/heliossr2) and install the CVL Tool and UML2 to be able to derive the models. The BaseModel.uml may not be recognized as a UML model in Eclipse Helios. This can be easily fixed by opening the BaseModel.uml file as a text file and changing, in the second line, xmlns:uml="http://www.eclipse.org/uml2/4.0.0/UML" to xmlns:uml="http://www.eclipse.org/uml2/3.0.0/UML"
