@@ -3,7 +3,7 @@
 ## From model variants to a model-based software product line
 
 ### Videos
-[Video 1: Analyzing, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.swf)
+[Video 1: Analyzing, for each model variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.swf)
 
 [Video 2: Feature identification and structural constraints discovery](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_2.swf)
 
