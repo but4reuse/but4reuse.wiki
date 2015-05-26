@@ -1,13 +1,13 @@
 # CVL Extractor
 
 ## Videos
-[Video 1: How to import the project and analyze, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.swf)
+[Video 1: Analyzing, for each variant, the Elements and the dependencies between Elements](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_1.swf)
 
 [Video 2: Feature identification and structural constraints discovery](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_2.swf)
 
 [Video 3: Extracting the BaseModel and the CVL model](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_3.swf)
 
-[Video 4: Using the BaseModel and the CVL model to derive models](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_4.swf)
+[Video 4: Using the Model-based Software Product Line. Deriving models from the BaseModel and the CVL model](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_4.swf)
 
 ## Tutorial: From model variants to a model-based software product line
 1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip)
