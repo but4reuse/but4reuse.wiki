@@ -72,5 +72,8 @@ This model is the one that is internally managed by the tool. It can be serializ
 ### CVL Extractor
 See the [CVL Extractor tutorial](CVLExtractorTutorial).
 
+### Feature list Preprocessing
+Right click the FeatureList model element from an existing feature list. Then select FeatureList Preprocessing. A window will allow you to perform the automatic generation of Feature negations or 2-wise or 3-wise feature interactions.
+
 ### Uninstall
 Help -> About Eclipse -> Installation details -> Installed software, then select the features starting with BUT4Reuse and click Uninstall
