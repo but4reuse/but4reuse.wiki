@@ -1,5 +1,5 @@
 ### Use this to cite BUT4Reuse
-Jabier Martinez, Tewfik Ziadi, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon : **Bottom-Up Adoption of Software Product Lines - A Generic and Extensible Approach**, SPLC 2015, Nashville, US, 20-24 July (to be presented)
+Jabier Martinez, Tewfik Ziadi, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon : **Bottom-Up Adoption of Software Product Lines - A Generic and Extensible Approach**, SPLC 2015, Nashville, US, 20-24 July **(to be presented)**
 
 ### EMF Models adapter
 Jabier Martinez, Tewfik Ziadi, Jacques Klein, and Yves Le Traon. **Identifying and Visualising Commonality and Variability in Model Variants**, ECMFA - European Conference on Modeling Foundations and Applications, LNCS Springer, 2014 [\[BibTex\]](http://dblp.uni-trier.de/rec/bibtex/conf/ecmdafa/MartinezZKT14) [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/ECMFA2014_Preprint.pdf)
