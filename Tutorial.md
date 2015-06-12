@@ -45,7 +45,7 @@ We can see how each image is decomposed in Pixel elements containing its positio
 ### Visualisations
 The results of the analysis are ready for inspection after launching feature identification
 
-1. In Preferences -> Visualiser -> Check the Blocks on Artefacts. Then the Visualiser Menu will show 7 Blocks (0 to 6) identified. And the Visualiser will show 4 bars corresponding to the 4 image variants. Each of the bars have the colors associated to it. We can see how Block 0 (in white) appears in all the 4 images. So this is the common part.
+1. In Preferences -> Visualiser -> Check the Blocks on Artefacts. Then the Visualiser Menu will show 7 Blocks (0 to 6) identified. And the Visualiser will show 4 bars corresponding to the 4 image variants. Each of the bars have the colors associated to it. We can see how Block 0 appears in all the 4 images. So this is the common part.
 1. Click in the header of any of the 4 bars to show the Elements of a variant enriched with the Block color associated to each of the Elements.
 1. You can click also in the "Show Elements" of the Visualiser Menu View to show the Elements of each Block.
 
@@ -60,7 +60,7 @@ Block 0 | Block 1 | Block 2 | Block 3 | Block 4 | Block 5 | Block 6
 ----|------|------|------|------|------|----
 ![block0](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block0.png)| ![block1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block1.png)| ![block2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block2.png)| ![block3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block3.png)| ![block4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block4.png)| ![block5](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block5.png)| ![block6](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block6.png)
 
-You can further play and create a new artefact variant by composing the identified Blocks. For this, in the Visualiser Menu View, deselect all the Blocks but keep checked Block 0, 1, 5 and 6. Then click in the "Construct" action and introduce the URI of the project again.
+You can further play and create a new artefact variant by composing the identified Blocks. For this, in the Visualiser Menu View, deselect all the Blocks but keep checked Block 0, 1, 4 and 6. Then click in the "Construct" action and introduce the URI of the project again.
 
 New composed variant |
 ----|
