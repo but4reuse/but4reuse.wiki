@@ -79,6 +79,14 @@ The results will be:
 * Block 4 mutually excludes Block 5
 * Block 5 mutually excludes Block 6
 
+### Change Block names
+1. Click in "Show Elements" of the Visualiser Menu View to show the Elements of each Block and put representative names to the Blocks. All the visualisations, including the constraints discovery view will be updated automatically.
+
+### Export feature model
+If feature IDE is installed you can export the feature model.
+1. Click in "Create feature model" of the Visualiser Menu View. Select the output folder. After block names modification the result is as following: 
+![blocksonartefacts](https://dl.dropboxusercontent.com/u/9351006/tutorial1/featuremodel.png)
+
 ### Exercise
 Add a new variant to the artefact model and repeat the process
 
