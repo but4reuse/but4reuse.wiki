@@ -84,6 +84,7 @@ The results will be:
 
 ### Export feature model
 If feature IDE is installed you can export the feature model.
+
 1. Click in "Create feature model" of the Visualiser Menu View. Select the output folder. After block names modification the result is as following: 
 ![blocksonartefacts](https://dl.dropboxusercontent.com/u/9351006/tutorial1/featuremodel.png)
 
