@@ -8,7 +8,7 @@ Welcome to the BUT4Reuse wiki!
 
 * [**CVL Extractor Tutorial**](CVLExtractorTutorial): How to automatically get a CVL model after feature identification on model variants.
 
-* [**Download variant examples**](Examples): To be used as example of BUT4Reuse functionalities
+* [**Examples**](Examples): To be used as example of BUT4Reuse functionalities
 
 * [**Available Adapters**](Adapters): Ready to use support for several Artefact types
 
