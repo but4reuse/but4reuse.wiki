@@ -34,3 +34,9 @@ org.but4reuse.adapters.eclipse -> Developed in this [fork](https://github.com/MD
 org.but4reuse.adapters.graphs
 
 Uses [Blueprints Tinkerpop](http://blueprints.tinkerpop.com) but we embedded the library in the plugin
+
+### Natural language text
+org.but4reuse.adapters.nltext
+
+### Music scores
+org.but4reuse.adapters.music
