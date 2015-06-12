@@ -71,13 +71,13 @@ New composed variant |
 1. Click on the action of this View to launch the Binary-Relation Constraints discovery algorithm
 The results will be:
 
-* Block 1 mutually excludes Block 4
+* Block 1 mutually excludes Block 5
 * Block 2 mutually excludes Block 4
 * Block 2 mutually excludes Block 5
-* Block 3 mutually excludes Block 4
+* Block 3 mutually excludes Block 5
 * Block 3 mutually excludes Block 6
 * Block 4 mutually excludes Block 5
-* Block 4 mutually excludes Block 6
+* Block 5 mutually excludes Block 6
 
 ### Exercise
 Add a new variant to the artefact model and repeat the process
