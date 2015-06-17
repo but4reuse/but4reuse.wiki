@@ -2,10 +2,12 @@
 
 [Tutorial](Tutorial)
 
-[UserManual](UserManual)
+[User Manual](UserManual)
 
-[CVLExtractor](CVLExtractorTutorial)
+[CVL Extractor](CVLExtractorTutorial)
 
 [Examples](Examples)
+
+[Adapters](Adapters)
 
 New: [SPLC2015 paper: data and reproducibility of the case study](SPLC2015)
