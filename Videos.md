@@ -1,2 +1,2 @@
-### Using BUT4Reuse with Model variants
+### Model variants
 Check [CVLExtractorTutorial](CVLExtractorTutorial) for videos.
