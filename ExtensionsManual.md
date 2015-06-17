@@ -10,6 +10,12 @@ plugin.xml -> Extensions -> org.but4reuse.blockidentification
 
 Learn by examples by looking at package org.but4reuse.blockidentification.impl
 
+### New Constraints Discovery algorithm
+plugin.xml -> Extensions -> org.but4reuse.constraints.discovery
+
+### New Feature location algorithm
+plugin.xml -> Extensions -> org.but4reuse.feature.location
+
 ### New visualisation
 plugin.xml -> Extensions -> org.but4reuse.visualisation
 
