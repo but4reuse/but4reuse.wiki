@@ -1,22 +1,15 @@
-### Text lines
-* **id:** textlines
-* **Plugin:** org.but4reuse.adapters.textlines
-* **Adaptable:** Any file that is not a folder
-* **Elements:** LineElement.
-* **Adapt:** The file is read line by line
-* **Similarity:** Levenshtein distance between strings
-* **Dependencies:** None
-* **Construct:** Append the line strings to an empty file
-
-### File structure
-* **id:** filestructure
-* **Plugin:** org.but4reuse.adapters.filestructure
-* **Adaptable:** Any folder
-* **Elements:** FileElement and FolderElement (FolderElement extends FileElement)
-* **Adapt:** Pre-Order tree traversal of its structure
-* **Similarity:** Name and relative path to the initial folder. Optionally file contents based on MD5 hashing
-* **Dependencies:** Containment dependency
-* **Construct:** Copy the resources in a given destination
+![](https://cdn1.iconfinder.com/data/icons/bnw/64x64/mimetypes/source_c.png)
+![](https://cdn1.iconfinder.com/data/icons/CrystalClear/64x64/apps/java.png)
+![](https://cdn0.iconfinder.com/data/icons/customicondesign-office6-shadow/64/question-type-multiple-correct.png)
+![](https://cdn4.iconfinder.com/data/icons/miu/22/editor_document_file_2-64.png)
+![](https://cdn1.iconfinder.com/data/icons/Futurosoft%20Icons%200.5.2/64x64/filesystems/folder_home.png)
+![](https://cdn1.iconfinder.com/data/icons/CrystalClear/64x64/mimetypes/image.png)
+![](https://cdn1.iconfinder.com/data/icons/glaze/64x64/mimetypes/spreadsheet.png)
+![](https://cdn1.iconfinder.com/data/icons/hawcons/32/699042-icon-53-notebook-list-64.png)
+![](https://cdn1.iconfinder.com/data/icons/Vista-Inspirate_1.0/64x64/apps/eclipse.png)
+![](https://cdn0.iconfinder.com/data/icons/customicondesign-office6-shadow/64/question-type-drag-drop.png)
+![](https://cdn3.iconfinder.com/data/icons/flatforlinux/64/27-Edit%20Text.png)
+![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png) and JSON (on-going)
 
 ### C and Java source code
 * **id:** c or java
@@ -39,6 +32,27 @@
 * **Dependencies:** Container dependency of classes, attributes and references. Referenced elements dependencies.
 * **Construct:** Use [CVLExtractor](CVLExtractor) to create CVL models. Extra plugin: org.but4reuse.adapters.emf.cvl
 * **Other:** Requires [EMF Diff/Merge](http://wiki.eclipse.org/EMF_DiffMerge) installation. Related documentation can be found as [research publication](Publications).
+
+### Text lines
+* **id:** textlines
+* **Plugin:** org.but4reuse.adapters.textlines
+* **Adaptable:** Any file that is not a folder
+* **Elements:** LineElement.
+* **Adapt:** The file is read line by line
+* **Similarity:** Levenshtein distance between strings
+* **Dependencies:** None
+* **Construct:** Append the line strings to an empty file
+
+### File structure
+* **id:** filestructure
+* **Plugin:** org.but4reuse.adapters.filestructure
+* **Adaptable:** Any folder
+* **Elements:** FileElement and FolderElement (FolderElement extends FileElement)
+* **Adapt:** Pre-Order tree traversal of its structure
+* **Similarity:** Name and relative path to the initial folder. Optionally file contents based on MD5 hashing
+* **Dependencies:** Containment dependency
+* **Construct:** Copy the resources in a given destination
+
 
 ### Images
 * **id:** images
