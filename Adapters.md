@@ -39,7 +39,7 @@
 * **Adaptable:** Any file that is not a folder
 * **Elements:** LineElement.
 * **Adapt:** The file is read line by line
-* **Similarity:** Levenshtein distance between strings
+* **Similarity:** [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance) between strings
 * **Dependencies:** None
 * **Construct:** Append the line strings to an empty file
 
@@ -49,7 +49,7 @@
 * **Adaptable:** Any folder
 * **Elements:** FileElement and FolderElement (FolderElement extends FileElement)
 * **Adapt:** Pre-Order tree traversal of its structure
-* **Similarity:** Name and relative path to the initial folder. Optionally file contents based on MD5 hashing
+* **Similarity:** Name and relative path to the initial folder. Optionally file contents based on [MD5 hashing](https://en.wikipedia.org/wiki/MD5)
 * **Dependencies:** Containment dependency
 * **Construct:** Copy the resources in a given destination
 
@@ -78,13 +78,13 @@
 ### Requirements
 * **id:** requirements
 * **Plugin:** org.but4reuse.adapters.requirements
-* **Adaptable:** Requirements Interchange Format (ReqIF) file
+* **Adaptable:** Requirements Interchange Format ([ReqIF](http://www.omg.org/spec/ReqIF/)) file
 * **Elements:** RequirementElement
-* **Adapt:** ReqIF model visitor with ProR
+* **Adapt:** ReqIF model visitor with [ProR, Eclipse Requirements Management Framework](http://eclipse.org/rmf/pror/)
 * **Similarity:** WUP natural language comparison technique
 * **Dependencies:** None defined yet
 * **Construct:** Append the requirements to an empty file
-* **Other:** Requires the installation of [ProR, Eclipse Requirements Management Framework](http://eclipse.org/rmf/pror/)
+* **Other:** Requires the installation of ProR
 
 ### Eclipse installations adapter
 * **id:** eclipse
@@ -102,7 +102,7 @@
 * **Plugin:** org.but4reuse.adapters.graphs
 * **Adaptable:** A GraphML or GML file
 * **Elements:** VertexElement and EdgeElement
-* **Adapt:** Blueprints Tinkerpop graph visitor
+* **Adapt:** [Blueprints Tinkerpop](https://github.com/tinkerpop/blueprints/wiki) graph visitor
 * **Similarity:** Label string similarity. The attributes used for the label can be defined in the adapter user preferences.
 * **Dependencies:** Vertex dependency based on the edges
 * **Construct:** Subgraphs creation in GraphML format
@@ -113,7 +113,7 @@
 * **Plugin:** org.but4reuse.adapters.nltext
 * **Adaptable:** Any file
 * **Elements:** SentenceElement
-* **Adapt:** Sentence splitter using OpenNLP library
+* **Adapt:** Sentence splitter using [OpenNLP](https://opennlp.apache.org/) library
 * **Similarity:** WUP natural language comparison similarity
 * **Dependencies:** None defined
 * **Construct:** A file with the selected sentences
@@ -122,7 +122,7 @@
 ### Music scores
 * **id:** music
 * **Plugin:** org.but4reuse.adapters.music
-* **Adaptable:** MusicXML file
+* **Adaptable:** [MusicXML](http://www.musicxml.com/) file
 * **Elements:** NoteElement
 * **Adapt:** MusicXML parser
 * **Similarity:** Same note position in the measure, same pitch and duration. (On-going work)
