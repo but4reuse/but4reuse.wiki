@@ -50,6 +50,9 @@ Window -> Preferences -> BUT4Reuse -> Block identification
 ### Selecting Constraints discovery algorithms
 Window -> Preferences -> BUT4Reuse -> Constraints discovery
 
+### Adapt the artefacts from the Artefact model concurrently
+Window -> Preferences -> BUT4Reuse -> Adapters, and then check the Adapt concurrently option. It is highly discouraged for the filestructure and eclipse adapters, there is some problem with the access to the file-system. But no problem was found for other adapters.
+
 ### Visualising with the Visualiser
 The Visualiser is one of the visualisation paradigms in BUT4Reuse. To show them first, make sure that they are visible. Window -> Show view -> Other... -> Visualiser -> Visualiser and Visualiser Menu. After this, in
 Window -> Preferences -> Visualiser you can select your visualisation.
@@ -74,6 +77,3 @@ See the [CVL Extractor tutorial](CVLExtractorTutorial).
 
 ### Feature list Preprocessing
 Right click the FeatureList model element from an existing feature list. Then select FeatureList Preprocessing. A window will allow you to perform the automatic generation of Feature negations or 2-wise or 3-wise feature interactions.
-
-### Uninstall
-Help -> About Eclipse -> Installation details -> Installed software, then select the features starting with BUT4Reuse and click Uninstall
