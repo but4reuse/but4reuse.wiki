@@ -1,42 +1,127 @@
 ### Text lines
-org.but4reuse.adapters.textlines
+* **id:** textlines
+* **Plugin:** org.but4reuse.adapters.textlines
+* **Adaptable:** Any file that is not a folder
+* **Elements:** LineElement.
+* **Adapt:** The file is read line by line
+* **Similarity:** Levenshtein distance between strings
+* **Dependencies:** None
+* **Construct:** Append the line strings to an empty file
 
 ### File structure
-org.but4reuse.adapters.filestructure
+* **id:** filestructure
+* **Plugin:** org.but4reuse.adapters.filestructure
+* **Adaptable:** Any folder
+* **Elements:** FileElement and FolderElement (FolderElement extends FileElement)
+* **Adapt:** Pre-Order tree traversal of its structure
+* **Similarity:** Name and relative path to the initial folder. Optionally file contents based on MD5 hashing
+* **Dependencies:** Containment dependency
+* **Construct:** Copy the resources in a given destination
 
 ### C and Java source code
-org.but4reuse.adapters.sourcecode
-
-Uses [FeatureHouse](http://www.infosun.fim.uni-passau.de/spl/apel/fh/) but we embedded the library in the plugin
+* **id:** c or java
+* **Plugin:** org.but4reuse.adapters.sourcecode
+* **Adaptable:** A folder containing source code
+* **Elements:** FSTNonTerminalNode and FSTTerminalNode
+* **Adapt:** [FeatureHouse](http://www.infosun.fim.uni-passau.de/spl/apel/fh/) source code visitor
+* **Similarity:** Feature Structure Tree (FST) positions and names comparison
+* **Dependencies:** FST nodes containment dependencies. Other dependencies such as Call Dependency Graphs (on-going work)
+* **Construct:** FeatureHouse extraction creating code fragments
+* **Other:** We embedded the FeatureHouse library in the adapter. No need to install.
 
 ### EMF models
-org.but4reuse.adapters.emf
-
-Related documentation can be found as [research publication](Publications).
-
-Requires [EMF Diff/Merge](http://wiki.eclipse.org/EMF_DiffMerge)
+* **id:** models
+* **Plugin:** org.but4reuse.adapters.emf
+* **Adaptable:** EMF model
+* **Elements:** EMFClassElement, EMFAttributeElement and EMFReferenceElement
+* **Adapt:** Pre-Order model traversal of containment relations
+* **Similarity:** EMF DiffMerge operations
+* **Dependencies:** Container dependency of classes, attributes and references. Referenced elements dependencies.
+* **Construct:** Use [CVLExtractor](CVLExtractor) to create CVL models. Extra plugin: org.but4reuse.adapters.emf.cvl
+* **Other:** Requires [EMF Diff/Merge](http://wiki.eclipse.org/EMF_DiffMerge) installation. Related documentation can be found as [research publication](Publications).
 
 ### Images
-org.but4reuse.adapters.images
+* **id:** images
+* **Plugin:** org.but4reuse.adapters.images
+* **Adaptable:** An image file in jpg, bmp, png, gif or ico format.
+* **Elements:** PixelElement
+* **Adapt:** Image pixel matrix visitor ignoring completely transparent pixels.
+* **Similarity:** Pixel cartesian coordinates, color and transparency.
+* **Dependencies:** A pixel depends on its position.
+* **Construct:** An image with the selected pixels.
+* **Other:** Check the [Tutorial](Tutorial)
 
 ### Comma-Separated-Value
-org.but4reuse.adapters.csv
+* **id:** csv
+* **Plugin:** org.but4reuse.adapters.csv
+* **Adaptable:** A csv file
+* **Elements:** CellElement
+* **Adapt:** csv matrix visitor
+* **Similarity:** Cell coordinates and String comparison of the value
+* **Dependencies:** A cell depends on its position.
+* **Construct:** A csv file with the selected cells.
 
 ### Requirements
-org.but4reuse.adapters.requirements
-
-Requires [ProR, Eclipse Requirements Management Framework](http://eclipse.org/rmf/pror/)
+* **id:** requirements
+* **Plugin:** org.but4reuse.adapters.requirements
+* **Adaptable:** Requirements Interchange Format (ReqIF) file
+* **Elements:** RequirementElement
+* **Adapt:** ReqIF model visitor with ProR
+* **Similarity:** WUP natural language comparison technique
+* **Dependencies:** None defined yet
+* **Construct:** Append the requirements to an empty file
+* **Other:** Requires the installation of [ProR, Eclipse Requirements Management Framework](http://eclipse.org/rmf/pror/)
 
 ### Eclipse installations adapter
-org.but4reuse.adapters.eclipse -> Developed in this [fork](https://github.com/MDiana/but4reuse)
+* **id:** eclipse
+* **Plugin:** org.but4reuse.adapters.eclipse
+* **Adaptable:** Eclipse installation folder
+* **Elements:** PluginElement and FileElement (PluginElement extends FileElement)
+* **Adapt:** Eclipse folder structure visitor
+* **Similarity:** Plugin ids and for the rest of the files, the same as in the filestructure adapter.
+* **Dependencies:** Plugin required bundles. Fragments have a dependency to the plugin host. Files have a containment dependency.
+* **Construct:** The selected plugins and files. Adjustment of the bundles.info configuration file.
+
 
 ### Graphs adapter
-org.but4reuse.adapters.graphs
-
-Uses [Blueprints Tinkerpop](http://blueprints.tinkerpop.com) but we embedded the library in the plugin
+* **id:** graphs
+* **Plugin:** org.but4reuse.adapters.graphs
+* **Adaptable:** A GraphML or GML file
+* **Elements:** VertexElement and EdgeElement
+* **Adapt:** Blueprints Tinkerpop graph visitor
+* **Similarity:** Label string similarity. The attributes used for the label can be defined in the adapter user preferences.
+* **Dependencies:** Vertex dependency based on the edges
+* **Construct:** Subgraphs creation in GraphML format
+* **Other:** Uses [Blueprints Tinkerpop](http://blueprints.tinkerpop.com) but we embedded the library in the plugin. No installation needed.
 
 ### Natural language text
-org.but4reuse.adapters.nltext
+* **id:** nltext
+* **Plugin:** org.but4reuse.adapters.nltext
+* **Adaptable:** Any file
+* **Elements:** SentenceElement
+* **Adapt:** Sentence splitter using OpenNLP library
+* **Similarity:** WUP natural language comparison similarity
+* **Dependencies:** None defined
+* **Construct:** A file with the selected sentences
+* **Other:** Uses OpenNLP but we embedded the library in the plugin. No installation needed.
 
 ### Music scores
-org.but4reuse.adapters.music
+* **id:** music
+* **Plugin:** org.but4reuse.adapters.music
+* **Adaptable:** MusicXML file
+* **Elements:** NoteElement
+* **Adapt:** MusicXML parser
+* **Similarity:** Same note position in the measure, same pitch and duration. (On-going work)
+* **Dependencies:** Position (On-going work)
+* **Construct:** A MusicXML file with the selected notes (On-going work)
+
+### JSON
+* **id:** json
+* **Plugin:** org.but4reuse.adapters.json
+* **Adaptable:** A JSON file
+* **Elements:** (On-going work)
+* **Adapt:** JSON parser
+* **Similarity:** (On-going work)
+* **Dependencies:** (On-going work)
+* **Construct:** A JSON file (On-going work)
+* **Other:** Development at branch https://github.com/cedricgobert2306/but4reuse
