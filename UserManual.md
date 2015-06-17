@@ -29,8 +29,11 @@ Open the ArtefactModel editor and right click the ArtefactModel element -> Featu
 ### Launch feature location
 Open the FeatureList editor and right click the FeatureList element -> Feature location
 
-### Launch constraints discovery
-Window -> Show view -> Others -> BUT4Reuse -> Constraints discovery. Then click on the action of this view.
+### Configure constraints discovery
+Window -> Preferences -> BUT4Reuse -> Constraints discovery. Select the constraints discovery approaches to be used. This will be launched as part of feature identification or location.
+
+### Pre-select adapters for an ArtefactModel
+The artefact model has a property called Adapters. Add the id of an adapter or a comma separated list of adapter ids. Check the ids at [the available adapters list](Adapters).
 
 ### Construct a Block or a set of Blocks together
 In the Visualiser Menu view, select one Block (or a set), then click in the Construct action in the same view and introduce an output URI. The default URI that appears is _platform:/resource/projectName/_ where you will have to replace _projectName_ with the name of an existing project in your Eclipse. To create a project, click on File -> New -> Other -> General -> Project. You can also introduce an absolute path as a default URI using the _file_ protocol. For example, in Windows, _file:/C:/myOutputFolder/_.
