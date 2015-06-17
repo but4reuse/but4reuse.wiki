@@ -4,9 +4,11 @@
 
 [User Manual](UserManual)
 
+[Videos](Videos)
+
 [CVL Extractor](CVLExtractorTutorial)
 
-[Examples](Examples)
+[Variant Examples](Examples)
 
 [Adapters](Adapters)
 
