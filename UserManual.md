@@ -53,6 +53,12 @@ Window -> Preferences -> BUT4Reuse -> Block identification
 ### Selecting Constraints discovery algorithms
 Window -> Preferences -> BUT4Reuse -> Constraints discovery
 
+### Selecting Feature location algorithm
+Window -> Preferences -> BUT4Reuse -> Feature location
+
+### Selecting the active visualisations
+Window -> Preferences -> BUT4Reuse -> Visualisations. None selected visualisations will not be shown nor updated.
+
 ### Adapt the artefacts from the Artefact model concurrently
 Window -> Preferences -> BUT4Reuse -> Adapters, and then check the Adapt concurrently option. It is highly discouraged for the filestructure and eclipse adapters, there is some problem with the access to the file-system. But no problem was found for other adapters.
 
