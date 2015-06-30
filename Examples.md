@@ -10,5 +10,5 @@ Check [Quick start Tutorial](Tutorial).
 ### Eclipse distribution variants
 Check [these instructions](SPLC2015#reproducing-the-eclipse-case-study) about downloading the eclipse distribution variants.
 
-### Music scores variants
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/Mozart_12_Variations_K265.zip): K265, 12 Variations by Mozart. To be used with the Music scores adapter (incubation).
+### Music score variants
+[Download](https://dl.dropboxusercontent.com/u/9351006/examples/Mozart_12_Variations_K265.zip): 12 Variations by Mozart (K265). To be used with the Music scores adapter. The files are [MusicXML](http://www.musicxml.com/) files to be opened with [MuseScore](http://www.musescore.com/) for example.
