@@ -27,7 +27,7 @@ Welcome to the BUT4Reuse wiki!
 ![](https://cdn3.iconfinder.com/data/icons/flatforlinux/64/27-Edit%20Text.png)
 ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png) and JSON (on-going)
 
-* ![](https://cdn1.iconfinder.com/data/icons/Momentum_MatteEntireSet/32/tool.png) [**Extensions development**](ExtensionsManual): How to create a new Adapter for an Artefact type, and how to contribute algorithms and visualisations.
+* [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
 
 Others
 
