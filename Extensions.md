@@ -53,4 +53,5 @@ Each bar is an artefact and the stripes are the Elements grouped by Block.
 ## Feature-specific heuristic HeatMap
 Showing feature location results and the numbers correspond to the percentage of the artefacts that have this block and implement this feature.
 
-
+## Artefacts similarity graph
+A graph where each node is an artefact and the edges have the weight of the similarity (0 to 1] of each pair of artefacts. For a given pair, no edge exists if the similarity is 0. In the current implementation the similarity is calculated as the cardinality of the union of the elements of the two artefacts minus the cardinality of the intersection, divided by the cardinality of the union of the elements of the two artefacts.
