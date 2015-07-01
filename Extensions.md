@@ -40,7 +40,7 @@ Information about the artefacts, the blocks and the features. Includes computati
 The identified constraints and the reasons.
 
 ## Graphs visualisations of Blocks and Elements
-Creates graphXML files to show Element dependencies and Block constraints.
+Creates graphXML files to show Element dependencies and Block constraints. The graphs are created in a graphVisualisations folder in the artefactmodel path.
 
 ## Visualiser: Block Elements on Artefacts
 Each bar is an artefact and the stripes are the Elements ordered as returned by the adapter.
@@ -54,4 +54,4 @@ Each bar is an artefact and the stripes are the Elements grouped by Block.
 Showing feature location results and the numbers correspond to the percentage of the artefacts that have this block and implement this feature.
 
 ## Artefacts similarity graph
-A graph where each node is an artefact and the edges have the weight of the similarity (0 to 1] of each pair of artefacts. For a given pair, no edge exists if the similarity is 0. In the current implementation the similarity is calculated as the cardinality of the union of the elements of the two artefacts minus the cardinality of the intersection, divided by the cardinality of the union of the elements of the two artefacts.
+A graph where each node is an artefact and the edges have the weight of the similarity (0 to 1] of each pair of artefacts. For a given pair, no edge exists if the similarity is 0. In the current implementation the similarity is calculated as the cardinality of the union of the elements of the two artefacts minus the cardinality of the intersection, divided by the cardinality of the union of the elements of the two artefacts. The graphXML file is created in a graphVisualisations folder in the artefactmodel path.
