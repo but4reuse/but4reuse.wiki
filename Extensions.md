@@ -30,5 +30,27 @@ It is the Feature-specific heuristic with a post-processing. We use the informat
 It check Requires and Excludes constraints for each combination of two blocks. Explained at [SPLC2015](SPLC2015).
 
 ## Apriori association rules
+Association rule learning based on the presence of the blocks in the artefacts.
 
 # Visualisation
+## Metrics
+Information about the artefacts, the blocks and the features. Includes computation time information for the different algorithms.
+
+## Constraints textual visualisation
+The identified constraints and the reasons.
+
+## Graphs visualisations of Blocks and Elements
+Creates graphXML files to show Element dependencies and Block constraints.
+
+## Visualiser: Block Elements on Artefacts
+Each bar is an artefact and the stripes are the Elements ordered as returned by the adapter.
+
+## Visualiser: Blocks on Artefacts
+Each bar is an artefact and the stripes are the Elements grouped by Block.
+
+## Visualiser: Features on Blocks
+## Visualiser: Blocks on Features
+## Feature-specific heuristic HeatMap
+Showing feature location results and the numbers correspond to the percentage of the artefacts that have this block and implement this feature.
+
+
