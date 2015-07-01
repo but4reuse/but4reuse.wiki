@@ -29,7 +29,7 @@ Welcome to the BUT4Reuse wiki!
 
 * [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
 
-Others
+_Others_
 
 [**_Contributing to the source code_**](DeveloperManual): How to contribute to BUT4Reuse core.
 
