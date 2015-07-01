@@ -8,7 +8,7 @@ Check [Quick start Tutorial](Tutorial).
 [Download](https://dl.dropboxusercontent.com/u/9351006/examples/bankingSystemsUML.zip): This example contains 3 variants of UML models regarding a Banking system.
 
 ### Vending Machines SCT model variants
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/VendingMachines_SCT.zip): This example contains 6 variants of SCT models, to be opened with [Yakindu Statecharts](http://statecharts.org/). [Download](https://dl.dropboxusercontent.com/u/9351006/examples/org.eclipse.emf.diffmerge.sct.zip) also an example of an specialization of the EMF diff/merge policy for SCT models.
+[Download](https://dl.dropboxusercontent.com/u/9351006/examples/VendingMachines_SCT.zip): This example contains 6 variants of SCT models, to be opened with [Yakindu Statecharts](http://statecharts.org/). It also contains a feature list for feature location. [Download](https://dl.dropboxusercontent.com/u/9351006/examples/org.eclipse.emf.diffmerge.sct.zip) also an example of an specialization of the EMF diff/merge policy for SCT models. 
 
 ### Eclipse distribution variants
 Check [these instructions](SPLC2015#reproducing-the-eclipse-case-study) about downloading the eclipse distribution variants.
