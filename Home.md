@@ -25,7 +25,8 @@ Welcome to the BUT4Reuse wiki!
 ![](https://cdn1.iconfinder.com/data/icons/Vista-Inspirate_1.0/64x64/apps/eclipse.png)
 ![](https://cdn0.iconfinder.com/data/icons/customicondesign-office6-shadow/64/question-type-drag-drop.png)
 ![](https://cdn3.iconfinder.com/data/icons/flatforlinux/64/27-Edit%20Text.png)
-![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png) and JSON (on-going)
+![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png)
+[[http://json.org/img/json160.gif|width=64px]]
 
 * [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
 
