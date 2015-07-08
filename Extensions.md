@@ -55,3 +55,6 @@ Showing feature location results and the numbers correspond to the percentage of
 
 ## Graph visualisation of Artefacts similarity
 A graph where each node is an artefact and the edges have the weight of the similarity (0 to 1] of each pair of artefacts. For a given pair, no edge exists if the similarity is 0. In the current implementation the similarity is calculated as 1 - (the cardinality of the union of the elements of the two artefacts minus the cardinality of the intersection, divided by the number of elements of both artefacts). The graphXML file is created in a graphVisualisations folder in the artefactmodel path. Select Undirected graph when opening it with Gephi. Then you can select Force Atlas 2 layout and increase the edge weight influence. You can also change the size of the nodes by applying Ranking using the Elements attribute. Another graph is created using a weight for the edges calculated ignoring the elements that are common for all the variants.
+
+## Word Clouds
+The word clouds of each Block using both term frequency and tf-idf.
