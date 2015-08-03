@@ -2,7 +2,9 @@ Welcome to the BUT4Reuse wiki!
 
 * ![](https://cdn0.iconfinder.com/data/icons/small-n-flat/24/678126-box-in-32.png) [**Installation  instructions**](Installation): Proceed with the installation
 
-* ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Tutorial! Quick start!**](Tutorial): Follow a simple and illustrative example
+* ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Tutorial! Quick start!**](Tutorial): Follow a simple and illustrative example.
+
+* ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Tutorials**](Tutorials): List of tutorials.
 
 * ![](https://cdn3.iconfinder.com/data/icons/alcohol/PNG/Manual.png) [**User manual**](UserManual): How to identify commonality and variability, how to perform feature identification and location, how to perform constraints discovery, how to construct reusable assets, how to change BUT4Reuse preferences.
 
