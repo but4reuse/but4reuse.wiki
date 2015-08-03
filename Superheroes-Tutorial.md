@@ -45,6 +45,10 @@ E: id=1 fromTo=s2->s3, edgeLabel=throwHammer
 
 E: id=3 fromTo=s3->s2, edgeLabel=retrieveWeapon
 
+1. You can click on the bars of the Visualiser view to see the Elements of each of the variants and their correspondence to blocks.
+
+![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroeselements.png)
+
 1. In the Show Elements dialog for each block, you can also change the name of the blocks. Put names to each of the blocks according to the elements it contains.
 
 ### Construct
