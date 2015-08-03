@@ -2,15 +2,13 @@ Welcome to the BUT4Reuse wiki!
 
 * ![](https://cdn0.iconfinder.com/data/icons/small-n-flat/24/678126-box-in-32.png) [**Installation  instructions**](Installation): Proceed with the installation
 
-* ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Tutorial! Quick start!**](Tutorial): Follow a simple and illustrative example.
+* ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Quick start!**](Tutorial): Follow the simple and illustrative first tutorial.
 
 * ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Tutorials**](Tutorials): List of tutorials.
 
 * ![](https://cdn3.iconfinder.com/data/icons/alcohol/PNG/Manual.png) [**User manual**](UserManual): How to identify commonality and variability, how to perform feature identification and location, how to perform constraints discovery, how to construct reusable assets, how to change BUT4Reuse preferences.
 
 * ![](https://cdn3.iconfinder.com/data/icons/social-7/500/Movie_play_video_you_tube_youtube-32.png) [**Videos**](Videos)
-
-* [**CVL Extractor Tutorial**](CVLExtractorTutorial): How to automatically get a CVL model after feature identification on model variants.
 
 * [**Variant Examples**](Examples): To be used as example of BUT4Reuse functionalities
 
