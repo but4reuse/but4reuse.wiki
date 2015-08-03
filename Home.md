@@ -37,3 +37,6 @@ _Others_
 [**_FeatureIDE extension for import/export_**](FeatureIDE): Variability modeling tool extension for importing feature models and more.
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) [**_Research publications_**](Publications): About Bottom-Up Technologies for Reuse
+
+Please cite as: Jabier Martinez, Tewfik Ziadi, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon : **Bottom-Up Adoption of Software Product Lines - A Generic and Extensible Approach**, 19th International Software Product Line Conference, SPLC 2015, Nashville, TN, US, 20-24 July
+
