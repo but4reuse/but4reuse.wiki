@@ -1,6 +1,6 @@
 [Installation](Installation)
 
-[Tutorial](Tutorial)
+[Tutorials](Tutorials)
 
 [User Manual](UserManual)
 
