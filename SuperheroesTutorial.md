@@ -1,5 +1,7 @@
 All the above tutorial material is courtesy of [Xavier Devroey](https://sites.google.com/site/xdevroey/) and [Gilles Perrouin](https://sites.google.com/site/gillesperrouin/). It corresponds to the introductory and illustrative slides of their contributions at [VaMoS 2015](http://fr.slideshare.net/XavierDevroey/covering-spl-behaviour-with-sampled-configurations-an-initial-assessment) and [FSE 2014](http://fr.slideshare.net/XavierDevroey/xde-fse14vc). The superheroe images belongs to [hedbonstudios](http://hedbonstudios.deviantart.com).
 
+Graphs are extensively used in Software Engineering. One of the usages is to represent state transition systems.
+
 * We consider these three variants of superheroes and the graphs that represents their state transition systems
 
 ![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroes.jpg)
