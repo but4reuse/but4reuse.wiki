@@ -49,7 +49,7 @@ E: id=3 fromTo=s3->s2, edgeLabel=retrieveWeapon
 
 ![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroeselements.png)
 
-1. In the Show Elements dialog for each block, you can also change the name of the blocks. Put names to each of the blocks according to the elements it contains.
+* In the Show Elements dialog for each block, you can also change the name of the blocks. Put names to each of the blocks according to the elements it contains.
 
 ### Construct
 We are going to construct the 150% state transition system. The 150% model is called to the model that represents the behavior of all possible variants.
