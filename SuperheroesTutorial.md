@@ -4,7 +4,7 @@ All the above tutorial material is courtesy of [Xavier Devroey](https://sites.go
 
 ![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroes.jpg)
 
-* [Download](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/exampleGraphs.zip) and import the exampleGraphs project that contains the three variants in graphML format.
+* [Download](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/exampleGraphs.zip) and import the exampleGraphs project that contains the three variants in graphML format. The graphs adapter support GML and graphML formats which can be opened and manipulated using, for example, the tool Gephi (gephi.org).
 
 1. Let's see how a graph is decomposed in Elements. For this open the _superheroes.artefactmodel_, right click in any of the variants and click on _Show Elements_. This will show you the nodes and edges of the graph.
 
@@ -56,7 +56,7 @@ We are going to construct the 150% state transition system. The 150% model is ca
 
 ![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroes150.jpg)
 
-1. Select all the Blocks on the _Visualiser Menu_ and click on the _Construct_ button. A graphml file will be created with all the nodes and edges. You can open and manipulate it with the tool gephi.org
+1. Select all the Blocks on the _Visualiser Menu_ and click on the _Construct_ button. A graphml file will be created with all the nodes and edges.
 
 **Exercise:** Create a new variant that is the combination of the hulk and ironman features.
 
