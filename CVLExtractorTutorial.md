@@ -1,4 +1,4 @@
-# CVL Extractor
+# MoVaPL, Model Variants to Product Line
 
 ## From model variants to a model-based software product line
 
