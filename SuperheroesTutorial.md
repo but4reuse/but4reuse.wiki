@@ -6,7 +6,7 @@ Graphs are extensively used in Software Engineering. One of the usages is to rep
 
 ![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroes.jpg)
 
-* [Download](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/exampleGraphs.zip) and import the exampleGraphs project that contains the three variants in graphML format. The graphs adapter support GML and graphML formats which can be opened and manipulated using, for example, the tool Gephi (gephi.org).
+* Download the superheroes project from the (Examples)[Examples] and import the exampleGraphs project that contains the three variants in graphML format. The graphs adapter support GML and graphML formats which can be opened and manipulated using, for example, the tool Gephi (gephi.org).
 
 1. Let's see how a graph is decomposed in Elements. For this open the _superheroes.artefactmodel_, right click in any of the variants and click on _Show Elements_. This will show you the nodes and edges of the graph (in a textual format).
 
