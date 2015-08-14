@@ -23,7 +23,7 @@ We recommend to have followed the UML variants tutorial before completing this t
 1. Analyze the Elements of the Blocks to change the Blocks' names.
 1. In the Visualiser Menu view, there is a button to extract CVL. Click on it and select an output URI. The BaseModel.uml and the CVL model will be created.
 
-### Creating a new model
+### Creating a new IFE model
 1. Open the CVL model and, apart from the 3 resolution elements that you will see, we are going to create a new resolution element. Create a new one including Block 0, No Block 1 and No Block 2.
 1. Push the Run CVL transformation button and select and output path. 4 melodymodeller files will be created. Open 4th melodymodeller (as it is from 0 to 3, take the number 3) which will contain only the model elements of Block 0 (the model elements that were common to the three variants).
 1. You can rename it as In-Flight Entertainment System.melodymodeller and overwrite the file in an Original IFE project in order to open the diagrams.
