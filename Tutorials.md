@@ -3,5 +3,8 @@
 
 * [**Superheroes tutorial**](SuperheroesTutorial): Using the Graphs adapter.
 
+### Intermediate tutorials
+* [**UML model variants tutorial**](CVLExtractorTutorial): Analyzing UML model variants and extracting a CVL model.
+
 ### Advanced tutorials
-* [**CVL Extractor**](CVLExtractorTutorial): Analyzing model variants and extracting a CVL model.
+* [**In-Flight Entertainment systems tutorial**](IFETutorial): Analyzing Polarsys's Capella model variants and extracting a CVL model.
