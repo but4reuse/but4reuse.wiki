@@ -1,5 +1,5 @@
 # In-Flight Entertainment System
-Capella is a systems-engineering modeling tool. Check out more at the [Capella webiste](http://polarsys.org/capella/). In the website, in the getting started section, the use an example dealing with an  In-Flight Entertainment System. The IFE system of the example is a single system but other two variants where created manually. We have the Original and the other two corresponds to low-cost IFE systems which are not including some of the existing features in the original.
+Capella is a systems-engineering modeling tool. Check out more at the [Capella webiste](http://polarsys.org/capella/). In the website, in the getting started section, an example dealing with an In-Flight Entertainment (IFE) System is used. [Check IFE at wikipedia](https://en.wikipedia.org/wiki/In-flight_entertainment). The IFE system of the example is a single system but other two variants where created manually. We have the Original and the other two corresponds to low-cost IFE systems which are not including some of the existing features in the original.
 
 This tutorial will show the basics of how to use MoVaPL and how to use it to derive a previously non existing variant.
 
@@ -26,4 +26,3 @@ We recommend to have followed the UML variants tutorial before completing this t
 ### Creating a new model
 1. Open the CVL model and, apart from the 3 resolution elements that you will see, we are going to create a new resolution element. Create a new one including Block 0, No Block 1 and No Block 2.
 1. Push the Run CVL transformation button and select and output path. 4 melodymodeller files will be created. Open 4th melodymodeller (as it is from 0 to 3, take the number 3) which will contain only the model elements of Block 0 (the model elements that were common to the three variants). You can rename it as In-Flight Entertainment System.melodymodeller and overwrite the file in an Original IFE project in order to open the diagrams.
-
