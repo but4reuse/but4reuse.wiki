@@ -7,4 +7,4 @@
 * [**UML model variants tutorial**](CVLExtractorTutorial): Analyzing UML model variants and extracting a CVL model.
 
 ### Advanced tutorials
-* [**In-Flight Entertainment systems tutorial**](IFETutorial): Analyzing Polarsys's Capella model variants and extracting a CVL model.
+* [**In-Flight Entertainment systems tutorial**](IFETutorial): Analyzing Polarsys's Capella model variants, extracting a CVL model and creating a new variant.
