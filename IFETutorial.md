@@ -3,7 +3,7 @@ Capella is a systems-engineering modeling tool. Check out more at the [Capella w
 
 This tutorial will show the basics of how to use MoVaPL and how to use it to derive a previously non existing variant.
 
-[Download IFE system variants](https://dl.dropboxusercontent.com/u/9351006/tutorialife/IFESystemVariants.zip)
+[Download IFE system variants from our Examples](Examples)
 
 We recommend to have followed the UML variants tutorial before completing this tutorial.
 
