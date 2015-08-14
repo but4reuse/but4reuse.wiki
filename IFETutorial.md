@@ -1,5 +1,5 @@
 # In-Flight Entertainment System
-Capella is a systems-engineering modeling tool. Check out more at the [Capella webiste](http://polarsys.org/capella/). In the website, in the getting started section, an example dealing with an In-Flight Entertainment (IFE) System is used. [Check IFE at wikipedia](https://en.wikipedia.org/wiki/In-flight_entertainment). The IFE system of the example is a single system but other two variants where created manually. We have the Original and the other two corresponds to low-cost IFE systems which are not including some of the existing features in the original.
+Capella is a systems-engineering modeling tool. Check out more at the [Capella website](http://polarsys.org/capella/). In their website, in the getting started section, an example dealing with an In-Flight Entertainment (IFE) System is used. More info about [IFE at wikipedia](https://en.wikipedia.org/wiki/In-flight_entertainment). The IFE system in the Capella example is a single system but other two variants where created manually. We have the Original and the other two corresponds to low-cost IFE systems which are not including some of the existing features in the original.
 
 This tutorial will show the basics of how to use MoVaPL and how to use it to derive a previously non existing variant.
 
