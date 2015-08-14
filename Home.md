@@ -10,7 +10,7 @@ Welcome to the BUT4Reuse wiki!
 
 * ![](https://cdn3.iconfinder.com/data/icons/social-7/500/Movie_play_video_you_tube_youtube-32.png) [**Videos**](Videos)
 
-* [**Variant Examples**](Examples): To be used as example of BUT4Reuse functionalities
+* ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/warehause.png)[**Variant Examples**](Examples): To be used as example of BUT4Reuse functionalities
 
 * [**Available Adapters**](Adapters): Ready to use support for several Artefact types
 
