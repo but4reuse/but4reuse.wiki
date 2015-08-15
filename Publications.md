@@ -1,5 +1,5 @@
 ### Use this to cite BUT4Reuse
-Jabier Martinez, Tewfik Ziadi, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon : **Bottom-Up Adoption of Software Product Lines - A Generic and Extensible Approach**, SPLC 2015, Nashville, US, 20-24 July [Data and Reproducibility of the Case Study](SPLC2015)
+Jabier Martinez, Tewfik Ziadi, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon : **Bottom-Up Adoption of Software Product Lines - A Generic and Extensible Approach**, SPLC 2015, Nashville, US, 20-24 July [\[Data and Reproducibility of the Case Study\]](SPLC2015) [\[BibTeX\]](http://dblp.uni-trier.de/rec/bibtex/conf/splc/MartinezZBKT15)
 
 ### EMF Models adapter
 J. Martinez, T. Ziadi, T. Bissyandé, J. Klein, and Y. Le Traon : **Automating the Extraction of Model-based Software Product Lines from Model Variants**, ASE 2015, Lincoln, Nebraska, US, 9-13 November (to be presented)
@@ -9,7 +9,7 @@ Jabier Martinez, Tewfik Ziadi, Jacques Klein, and Yves Le Traon. **Identifying a
 ### FRoGs visualisation paradigm
 For the moment, BUT4Reuse allows to export to FRoGs (full integration planned).
 
-Jabier Martinez, Tewfik Ziadi, Raul Mazo, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon. **Feature Relations Graphs: A Visualisation Paradigm for Feature Constraints in Software Product Lines**, VISSOFT - IEEE Working Conference on Software Visualization, IEEE Computer Society, 2014 [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/files/vissoft2014.pdf)
+Jabier Martinez, Tewfik Ziadi, Raul Mazo, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon. **Feature Relations Graphs: A Visualisation Paradigm for Feature Constraints in Software Product Lines**, VISSOFT - IEEE Working Conference on Software Visualization, IEEE Computer Society, 2014 [\[BibTeX\]](http://dblp.uni-trier.de/rec/bibtex/conf/vissoft/MartinezZMBKT14) [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/files/vissoft2014.pdf) 
 
 ### Other usages: Feature location in single systems
 Jabier Martinez, Jan Malburg, Tewfik Ziadi and Goerschwin Fey. **Towards analysing feature locations through testing traces with BUT4Reuse**, DUHDe 2015, Design Automation for Understanding Hardware Designs, associated with DATE, 2015
