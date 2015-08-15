@@ -61,5 +61,5 @@ Check [these instructions](SPLC2015#reproducing-the-eclipse-case-study) about do
 
 ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png)
 
-### Music score variants
+### 12 Variations by Mozart (K265)
 [Download](https://dl.dropboxusercontent.com/u/9351006/examples/Mozart_12_Variations_K265.zip): 12 Variations by Mozart (K265). To be used with the Music scores adapter. The files are [MusicXML](http://www.musicxml.com/) files to be opened with [MuseScore](http://www.musescore.com/).
