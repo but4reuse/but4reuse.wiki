@@ -18,7 +18,15 @@ We recommend to have followed the UML variants tutorial before completing this t
 ### Feature identification and CVL model extraction
 1. Launch BUT4Reuse (which the Capella target platform) in a new workspace. Import there the three projects of IFE systems.
 1. Some visualisations can take a lot of time, so in BUT4Reuse preferences, activate only Constraints Textual Visualisation, Metrics, Visualiser Block Elements on Artefacts and Visualiser Blocks on Artefacts.
-1. Create an artefact model and add the three files with the extension melodymodeller. Right click in one of the artefacts to see its Elements.
+1. Create an artefact model and add the three files with the extension melodymodeller. Keep the files inside their own capella projects.
+
+![](https://dl.dropboxusercontent.com/u/9351006/tutorialife/ife.png)
+
+1. Right click in one of the artefacts to see its Elements.
+1. You can also right click an artefact and select the create graph action. By using gephi, select Force Atlas 2 as layout and a partition by the ElementType attribute to change the colors of the elements. You can also apply a filter to only show EMFClassElement elements. You can change the size of the nodes depending on the in-dregree (number of child) using ranking. This is the result of applying this filter in the IFE Original variant so here the nodes are only the model elements excluding attributes and references, and the edges are the containment relations. In the gephi data laboratory you can see the properties of each node or edge. You can select the first element in the data laboratory (the Project element which is the root) and click on "select on Overview". Then you can go back to the Overview and change the color to red for example.
+
+![](https://dl.dropboxusercontent.com/u/9351006/tutorialife/graph.png)
+
 1. Perform feature identification. 3 Blocks will be identified and the constraint Block 1 requires Block 0 and the constraint Block 2 requires Block 0 will be identified.
 1. Analyze the Elements of the Blocks to change the Blocks' names.
 1. In the Visualiser Menu view, there is a button to extract CVL. Click on it and select an output URI. The BaseModel.uml and the CVL model will be created.
