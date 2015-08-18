@@ -27,8 +27,8 @@ We recommend to have followed the UML variants tutorial before completing this t
 
 ![](https://dl.dropboxusercontent.com/u/9351006/tutorialife/graph.png)
 
-1. Perform feature identification. 3 Blocks will be identified and the constraint Block 1 requires Block 0 and the constraint Block 2 requires Block 0 will be identified.
-1. Analyze the Elements of the Blocks to change the Blocks' names.
+1. Right click the artefact model root and Perform feature identification. 3 Blocks will be identified and the constraint Block 1 requires Block 0 and the constraint Block 2 requires Block 0 will be identified.
+1. Analyze the Elements of the Blocks to change the Blocks' names. This is a manual task. You will notice that one block is the common part and then one is related to Wi-Fi for passengers and the other for Exterior Video support for the IFE system.
 1. In the Visualiser Menu view, there is a button to extract CVL. Click on it and select an output URI. The BaseModel.uml and the CVL model will be created.
 
 ### Creating a new IFE model
