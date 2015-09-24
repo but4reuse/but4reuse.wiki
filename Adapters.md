@@ -139,4 +139,3 @@
 * **Similarity:** The path to the root including array indexes
 * **Dependencies:** The parent element
 * **Construct:** A JSON file
-* **Other:** Further development at branch https://github.com/cedricgobert2306/but4reuse
