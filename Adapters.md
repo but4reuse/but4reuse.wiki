@@ -32,7 +32,7 @@
 * **Similarity:** EMF DiffMerge operations
 * **Dependencies:** Container dependency of classes, attributes and references. Referenced elements dependencies.
 * **Construct:** Use [CVLExtractor](CVLExtractor) to create CVL models. Extra plugin: org.but4reuse.adapters.emf.cvl
-* **Other:** Requires [EMF Diff/Merge](http://wiki.eclipse.org/EMF_DiffMerge) installation. Related documentation can be found as [research publication](Publications).
+* **Other:** Requires [EMF Diff/Merge](http://wiki.eclipse.org/EMF_DiffMerge) installation. [EMF Diff/Merge download](http://wiki.eclipse.org/EMF_DiffMerge/Download#0.2.0_-_Kepler_06.2F2013). Related documentation can be found as [research publication](Publications).
 
 ### Text lines
 * **id:** textlines
