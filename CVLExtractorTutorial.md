@@ -13,7 +13,7 @@
 
 ### Tutorial instructions
 1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip)
-1. [Install EMF diffmerge](http://wiki.eclipse.org/EMF_DiffMerge/Download)
+1. [Install EMF diffmerge v0.3](http://wiki.eclipse.org/EMF_DiffMerge/Download)
 1. Download the Banking system UML model variants project from our examples [(Examples)](Examples) and import the project in BUT4Reuse. The project contains an ArtefactModel that groups the three variants for the analysis.
 1. Perform the Feature Identification action from the ArtefactModel [(UserManual)](UserManual)
 1. In the Visualiser Menu view, there is a button to extract CVL. Click on it and select an output URI. The BaseModel.uml and the CVL model will be created.
