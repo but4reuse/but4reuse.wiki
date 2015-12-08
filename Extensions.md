@@ -11,7 +11,7 @@ All the blocks are disjoint among them. They are ordered by the number of artefa
 Each Element is a Block. This is the lowest level of granularity for the blocks.
 
 ## Formal Concepts
-This is an implementation based on Formal Concept Analysis. The difference with Interdependent Elements is that the blocks are ordered by the number of artefacts that contains the block.
+This is an implementation based on Formal Concept Analysis. After formal concepts calculation, the concepts are sorted by their frequency in the artefacts.
 
 # Feature location
 
@@ -34,6 +34,9 @@ It check Requires and Excludes constraints for each combination of two blocks. E
 
 ## Apriori association rules
 Association rule learning based on the presence of the blocks in the artefacts.
+
+## Concept lattices
+Analysis of concept lattices from formal concept analysis to discover requires and excludes constraints.
 
 # Visualisation
 ## Metrics
@@ -61,3 +64,6 @@ A graph where each node is an artefact and the edges have the weight of the simi
 
 ## Word Clouds
 The word clouds of each Block using both term frequency and tf-idf.
+
+## Formal Concepts Analysis visualisations
+Visualisation of the formal contexts (dot file to be opened with GraphViz).
