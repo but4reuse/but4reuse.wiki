@@ -24,8 +24,12 @@ A feature is located in a block when the block always appears in the artefacts t
 ## Non conservative Feature-specific heuristic 
 It is the Feature-specific heuristic with a post-processing. We use the information from constraints discovery and for each feature, we remove the blocks that are required from other blocks of this feature.
 
-## Word Clouds feature location
+## Word Clouds feature location (Information retrieval)
 Term frequency and tf-idf based feature location that uses feature name and descriptions to map them to the blocks.
+
+## Latent Semantic Indexing (beta) (Information retrieval)
+
+## Relational Contexts, Formal Concept Analysis-based feature location
 
 # Constraints discovery
 
