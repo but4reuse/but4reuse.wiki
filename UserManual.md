@@ -7,10 +7,24 @@ Window -> Open perspective -> Other... -> BUT4Reuse
 ![](https://dl.dropboxusercontent.com/u/9351006/usermanual/perspective.png)
 
 ### BUT4Reuse preferences
+These preferences allow you to select the algorithms that you will want to use as well as their configuration.
 Window -> Preferences -> BUT4Reuse
 
+### Create a Project
+BUT4Reuse does not require any special project nature. Just create a general project.
+
+File -> New... -> Other... -> General -> Project.
+
+If the BUT4Reuse perspective is active you can access the creation wizard directly
+
+![](https://dl.dropboxusercontent.com/u/9351006/usermanual/new.png)
+
 ### Create an ArtefactModel
-File -> New... -> Other... -> BUT4Reuse -> ArtefactModel. Right click the ArtefactModel -> New child... to add Artefacts. Right click in the editor -> Show properties view, to show and modify properties.
+File -> New... -> Other... -> BUT4Reuse -> ArtefactModel.
+
+![](https://dl.dropboxusercontent.com/u/9351006/usermanual/new.png)
+
+Right click the ArtefactModel -> New child... to add Artefacts. Right click in the editor -> Show properties view, to show and modify properties.
 
 ### Adding artefacts to the ArtefactModel
 Artefacts can be manually added or they can be dropped directly in the ArtefactModel editor. You also have the Window -> Show view -> Other -> Input Drop view to drop the artefact variants. For example, select the files or folder from the Eclipse navigator or from your desktop and drop them in the editor. This way, the URIs of the artefacts will be automatically set.
