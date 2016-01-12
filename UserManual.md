@@ -8,6 +8,7 @@ Window -> Open perspective -> Other... -> BUT4Reuse
 
 ### BUT4Reuse preferences
 These preferences allow you to select the algorithms that you will want to use as well as their configuration.
+
 Window -> Preferences -> BUT4Reuse
 
 ### Create a Project
