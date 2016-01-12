@@ -28,15 +28,14 @@ Welcome to the BUT4Reuse wiki!
 ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png)
 [[http://json.org/img/json160.gif|width=64px]]
 
-* [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
+* ![](https://cdn0.iconfinder.com/data/icons/opensourceicons/32/processing.png) [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
 
 _Others_
 
-[**_Contributing to the source code_**](DeveloperManual): How to contribute to BUT4Reuse core.
+![](https://cdn3.iconfinder.com/data/icons/ultimate-social/150/48_github-32.png) [**_Contributing to the source code_**](DeveloperManual): How to contribute to BUT4Reuse core.
 
 [**_FeatureIDE extension for import/export_**](FeatureIDE): Variability modeling tool extension for importing feature models and more.
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) [**_Research publications_**](Publications): About Bottom-Up Technologies for Reuse
 
 Please cite as: Jabier Martinez, Tewfik Ziadi, Tegawendé Bissyandé, Jacques Klein, and Yves Le Traon : **Bottom-Up Adoption of Software Product Lines: A Generic and Extensible Approach**, 19th International Software Product Line Conference, SPLC 2015, Nashville, TN, US, 20-24 July. [\[**Bib**\]](http://dblp.uni-trier.de/rec/bibtex/conf/splc/MartinezZBKT15)
-
