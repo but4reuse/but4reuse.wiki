@@ -1,6 +1,10 @@
 ## Basics
 ### BUT4Reuse perspective
+The BUT4Reuse perspective in the Eclipse IDE will allow you quick access to BUT4Reuse views and wizards. It is not mandatory to have it active but it can easy your work. To activate it:
+
 Window -> Open perspective -> Other... -> BUT4Reuse
+
+![](https://dl.dropboxusercontent.com/u/9351006/usermanual/perspective.png)
 
 ### BUT4Reuse preferences
 Window -> Preferences -> BUT4Reuse
