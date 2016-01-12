@@ -22,8 +22,6 @@ If the BUT4Reuse perspective is active you can access the creation wizard direct
 ### Create an ArtefactModel
 File -> New... -> Other... -> BUT4Reuse -> ArtefactModel.
 
-![](https://dl.dropboxusercontent.com/u/9351006/usermanual/new.png)
-
 Right click the ArtefactModel -> New child... to add Artefacts. Right click in the editor -> Show properties view, to show and modify properties.
 
 ### Adding artefacts to the ArtefactModel
