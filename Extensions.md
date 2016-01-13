@@ -15,8 +15,14 @@ This is an implementation based on Formal Concept Analysis. After formal concept
 
 # Feature location
 
-## Strict Feature-specific location
+## Strict Feature-specific location (SFS)
 A feature is located in a block when the block always appears in the artefacts that implements this feature, and it never appears in any artefact that does not implement this feature.
+
+## SFS and shared term
+
+## SFS and term frequency
+
+## SFS and tf-idf
 
 ## Feature-specific heuristic
 A feature is located in a block when the block always appears in the artefacts that implements this feature.
@@ -29,7 +35,9 @@ Term frequency and tf-idf based feature location that uses feature name and desc
 
 ## Latent Semantic Indexing (beta) (Information retrieval)
 
-## Relational Contexts, Formal Concept Analysis-based feature location
+## Relational Contexts, Formal Concept Analysis-based feature location (beta)
+
+
 
 # Constraints discovery
 
