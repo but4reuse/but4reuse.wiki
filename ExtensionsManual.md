@@ -14,7 +14,7 @@ Learn by examples by looking at package org.but4reuse.blockidentification.impl
 plugin.xml -> Extensions -> org.but4reuse.constraints.discovery
 
 ### New Feature location algorithm
-* Create a plugin and create a java class that implements org.but4reuse.feature.location.IFeatureLocation. For the moment keep the methods implementation empty.
+* Create a plugin and create a java class that implements org.but4reuse.feature.location.IFeatureLocation. You only need to implement a method, locateFeatures. For the moment keep the method implementation empty. For example:
 
 ```
 public class MyFeatureLocationTechnique implements IFeatureLocation {
@@ -35,7 +35,7 @@ public class MyFeatureLocationTechnique implements IFeatureLocation {
 <plugin>
    <extension point="org.but4reuse.feature.location">
       <feature.location
-            class="org.myplugin.MyFeatureLocationTechnique"
+            class="org.but4reuse.myplugin.MyFeatureLocationTechnique"
             name="My feature location technique">
       </feature.location>
    </extension>
