@@ -6,12 +6,16 @@ http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 
 ![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/import.png)
 
-https://github.com/but4reuse/but4reuse.git    . No user and password is needed.
+https://github.com/but4reuse/but4reuse.git    . No port is normally needed and no user and password is needed.
 
 ![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/git.png)
 
+Then click on Import existing projects and wait, then select all the plugins that appear and they will appear in the Eclipse workspace.
+
 - Do not worry if some projects have errors, probably you do not need them (See Troubleshooting subsection).
-- Launch the source code (Right click in any project, Run as -> Eclipse Application) and a new eclipse will open containing the BUT4Reuse tool
+- Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded a new eclipse will open containing the BUT4Reuse tool
+
+![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/run.png)
 
 **Troubleshooting**
 - Most of the projects have errors: Check in Windows -> Preferences -> Java -> Compiler -> Compilance level. Set it to 1.7. Use a java 1.8 jdk
