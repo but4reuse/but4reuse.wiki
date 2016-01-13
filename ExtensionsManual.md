@@ -15,14 +15,40 @@ plugin.xml -> Extensions -> org.but4reuse.constraints.discovery
 
 ### New Feature location algorithm
 * Create a plugin and create a java class that implements org.but4reuse.feature.location.IFeatureLocation. For the moment keep the methods implementation empty.
+
+```
+public class MyFeatureLocationTechnique implements IFeatureLocation {
+	@Override
+	public List<LocatedFeature> locateFeatures(FeatureList featureList, AdaptedModel adaptedModel,
+			IProgressMonitor monitor) {
+		List<LocatedFeature> locatedFeatures = new ArrayList<LocatedFeature>();
+		monitor.subTask("Hey user, my feature location technique is starting");
+		// TODO my technique implementation
+		return locatedFeatures;
+	}
+}
+```
+
 * Register it at plugin.xml -> Extensions -> org.but4reuse.feature.location
-* Once you have done this, check that the new feature location technique appears once you launch your code. You can check it in Window -> Preferences -> BUT4Reuse -> Feature Location
+
+```
+<plugin>
+   <extension point="org.but4reuse.feature.location">
+      <feature.location
+            class="org.myplugin.MyFeatureLocationTechnique"
+            name="My feature location technique">
+      </feature.location>
+   </extension>
+</plugin>
+```
+
+* Once you have done this, check that the new feature location technique appears once you launch BUT4Reuse. You can check it in Window -> Preferences -> BUT4Reuse -> Feature Location
 * As you can see in IFeatureLocation, you need to implement the locateFeatures method so you will need to return a list of LocatedFeatures (org.but4reuse.feature.location.LocatedFeature). As input parameter of locateFeatures you have the information of the feature list and the adapted (abstracted) model of the artefacts. As it is pure java code, there is no limitation on getting extra information from other sources in the implementation of this method. The LocatedFeature (using your algorithm) can be at Element level or at Block level, as you want. For the LocatedFeature you will need also to provide a confidence. This is because the users of your technique can define a threshold in Window -> Preferences -> BUT4Reuse -> Feature Location when using the technique.
 
 ### New visualisation
 * Create a plugin and create a java class that implements org.but4reuse.visualisation.IVisualisation
 * Register it at plugin.xml -> Extensions -> org.but4reuse.visualisation
-* Once you have done this, check that the new visualisation appears once you launch your code. You can check it in Window -> Preferences -> BUT4Reuse -> Visualisation
+* Once you have done this, check that the new visualisation appears once you launch BUT4Reuse. You can check it in Window -> Preferences -> BUT4Reuse -> Visualisation
 * The visualisation _prepare_ and _show_ methods will be called automatically when the user perform Feature identification or location, or when the user perform any action that trigger a notification to the visualisations for update (e.g. when the user change the name of a block).
 * The class org.but4reuse.visualisation.helpers.VisualisationsHelper contains useful methods. For example, the method to call for notifying all the visualisations if the user interacts with your visualisation to change something.
 
