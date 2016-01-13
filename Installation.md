@@ -13,7 +13,7 @@ https://github.com/but4reuse/but4reuse.git    . No port is normally needed and n
 Then click on Import existing projects and wait, then select all the plugins that appear and they will appear in the Eclipse workspace.
 
 - Do not worry if some projects have errors, probably you do not need them (See Troubleshooting subsection).
-- Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded a new eclipse will open containing the BUT4Reuse tool
+- Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open containing the BUT4Reuse tool
 
 ![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/run.png)
 
