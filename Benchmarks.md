@@ -1,6 +1,7 @@
+![](https://dl.dropboxusercontent.com/u/9351006/eclipse_flb/eflbench.png)
+
 Eclipse Feature Location Benchmark for Software Families uses variants of Eclipse from which a ground-truth is extracted.
 
-![](https://dl.dropboxusercontent.com/u/9351006/eclipse_flb/eflbench.png)
 ## Feature Location
 A set of Feature Location techniques have been already integrated in BUT4Reuse.
 
@@ -100,5 +101,4 @@ Do you have your own technique? Do you want to compare it with others in this be
   The time performance is shown in the Metrics view. It is at the end of metrics report.
 
 ![](https://dl.dropboxusercontent.com/u/9351006/eclipse_flb/metrics.png)
-
 
