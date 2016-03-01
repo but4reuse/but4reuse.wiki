@@ -8,6 +8,8 @@
 
 [Variant Examples](Examples)
 
+[Benchmarks](Benchmarks)
+
 [Adapters](Adapters)
 
 [Extensions](Extensions)
