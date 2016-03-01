@@ -2,10 +2,15 @@
 
 Eclipse Feature Location Benchmark for Software Families uses variants of Eclipse from which a ground-truth is extracted.
 
-## Feature Location
 A set of Feature Location techniques have been already integrated in BUT4Reuse.
 
-Do you have your own technique? Do you want to compare it with others in this benchmark? For instructions on integrating your feature location technique to be used with EFLBench check [ExtensionsManual, Adding new Feature Location](ExtensionsManual#new-feature-location-algorithm)
+**_Do you have your own feature location technique?_**
+
+**_Do you want to compare it with others in this benchmark?_**
+
+Instructions on integrating your feature location technique to be used within EFLBench:
+
+[ExtensionsManual, Adding new Feature Location](ExtensionsManual#new-feature-location-algorithm)
 
 ## Benchmark construction
   Get the Eclipse package variants
