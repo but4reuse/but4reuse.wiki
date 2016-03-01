@@ -30,6 +30,8 @@ Welcome to the BUT4Reuse wiki!
 
 * ![](https://cdn0.iconfinder.com/data/icons/opensourceicons/32/processing.png) [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
 
+* ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/32/519790-100_Pressure_Reading-32.png) [** Benchmarks**](Benchmarks): Benchmarks for extractive SPL adoption techniques
+
 _Others_
 
 ![](https://cdn3.iconfinder.com/data/icons/ultimate-social/150/48_github-32.png) [**_Contributing to the source code_**](DeveloperManual): How to contribute to BUT4Reuse core.
