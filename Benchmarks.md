@@ -1,4 +1,4 @@
-Eclipse Feature Location Benchmark (EFLBench) uses variants of Eclipse from which a ground-truth is extracted.
+Eclipse Feature Location Benchmark for Software Families uses variants of Eclipse from which a ground-truth is extracted.
 
 ![](https://dl.dropboxusercontent.com/u/9351006/eclipse_flb/eflbench.png)
 ## Feature Location
