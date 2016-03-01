@@ -12,6 +12,8 @@ Welcome to the BUT4Reuse wiki!
 
 * ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/warehause.png)[**Variant Examples**](Examples): To be used as example of BUT4Reuse functionalities
 
+* ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/32/519790-100_Pressure_Reading-32.png) [**Benchmarks**](Benchmarks): A feature location benchmark using Eclipse variants
+
 * [**Available Adapters**](Adapters): Ready to use support for several Artefact types
 
 ![](https://cdn1.iconfinder.com/data/icons/bnw/64x64/mimetypes/source_c.png)
@@ -29,8 +31,6 @@ Welcome to the BUT4Reuse wiki!
 [[http://json.org/img/json160.gif|width=64px]]
 
 * ![](https://cdn0.iconfinder.com/data/icons/opensourceicons/32/processing.png) [**Available Extensions and Algorithms**](Extensions): Ready to use algorithms and visualisations
-
-* ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/32/519790-100_Pressure_Reading-32.png) [**Benchmarks**](Benchmarks): A feature location benchmark using Eclipse variants
 
 _Others_
 
