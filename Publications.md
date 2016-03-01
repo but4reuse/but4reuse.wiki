@@ -7,7 +7,7 @@ J. Martinez, T. Ziadi, T. Bissyandé, J. Klein, and Y. Le Traon : **Automating t
 Jabier Martinez, Tewfik Ziadi, Jacques Klein, and Yves Le Traon. **Identifying and Visualising Commonality and Variability in Model Variants**, ECMFA - European Conference on Modeling Foundations and Applications, LNCS Springer, 2014 [\[BibTex\]](http://dblp.uni-trier.de/rec/bibtex/conf/ecmdafa/MartinezZKT14) [\[PDF\]](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/ECMFA2014_Preprint.pdf)
 
 ### Eclipse Feature Location Benchmark
-Jabier Martinez, Tewfik Ziadi, Mike Papadakis, Tegawendé F. Bissyandé, Jacques Klein, and Yves Le Traon : Feature Location Benchmark for Software Families using Eclipse Community Releases, ICSR 2016, Limassol, Cyprus, 5-7 June. (to be presented)
+Jabier Martinez, Tewfik Ziadi, Mike Papadakis, Tegawendé F. Bissyandé, Jacques Klein, and Yves Le Traon : **Feature Location Benchmark for Software Families using Eclipse Community Releases**, ICSR 2016, Limassol, Cyprus, 5-7 June. (to be presented)
 
 ### FRoGs visualisation paradigm
 For the moment, BUT4Reuse allows to export to FRoGs (full integration planned).
