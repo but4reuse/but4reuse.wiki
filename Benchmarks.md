@@ -1,10 +1,10 @@
-Eclipse Feature Location Benchmark (EFLBench)
+Eclipse Feature Location Benchmark (EFLBench) uses variants of Eclipse from which a ground-truth is extracted.
 
 ![](https://dl.dropboxusercontent.com/u/9351006/eclipse_flb/eflbench.png)
 ## Feature Location
-BUT4Reuse already have integrated a set of Feature Location techniques.
+A set of Feature Location techniques have been already integrated in BUT4Reuse.
 
-Do you have your own technique? For instructions on integrating your feature location technique to be used with EFLBench check [ExtensionsManual, Adding new Feature Location](ExtensionsManual#new-feature-location-algorithm)
+Do you have your own technique? Do you want to compare it with others in this benchmark? For instructions on integrating your feature location technique to be used with EFLBench check [ExtensionsManual, Adding new Feature Location](ExtensionsManual#new-feature-location-algorithm)
 
 ## Benchmark construction
   Get the Eclipse package variants
