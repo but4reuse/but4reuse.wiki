@@ -1,5 +1,7 @@
 Welcome to the BUT4Reuse wiki!
 
+* ![](https://cdn3.iconfinder.com/data/icons/free-social-icons/67/twitter_circle_color-32.png) [**twitter.com/but4reuse**](https://twitter.com/but4reuse). Follow the latest news about BUT4Reuse.
+
 * ![](https://cdn0.iconfinder.com/data/icons/small-n-flat/24/678126-box-in-32.png) [**Installation  instructions**](Installation): Proceed with the installation
 
 * ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Quick start!**](Tutorial): Follow the simple and illustrative first tutorial.
