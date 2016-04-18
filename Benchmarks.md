@@ -10,7 +10,9 @@ A set of Feature Location techniques have been already integrated in BUT4Reuse.
 
 Instructions on integrating your feature location technique to be used within EFLBench:
 
-[ExtensionsManual, Adding new Feature Location](ExtensionsManual#new-feature-location-algorithm)
+* [ExtensionsManual, Adding new Feature Location](ExtensionsManual#new-feature-location-algorithm)
+
+_Cite as:_ Jabier Martinez, Tewfik Ziadi, Mike Papadakis, Tegawendé F. Bissyandé, Jacques Klein, and Yves Le Traon : **Feature Location Benchmark for Software Families using Eclipse Community Releases**, ICSR 2016, Limassol, Cyprus, 5-7 June
 
 ## Benchmark construction
   Get the Eclipse package variants
