@@ -13,6 +13,9 @@ Each Element is a Block. This is the lowest level of granularity for the blocks.
 ## Formal Concepts
 This is an implementation based on Formal Concept Analysis. After formal concepts calculation, the concepts are sorted by their frequency in the artefacts.
 
+## Interdependent Elements and structural splitting
+Not open sourced yet, ask but4reuse@gmail.com
+
 # Feature location
 
 ## Strict Feature-specific location (SFS)
@@ -31,7 +34,7 @@ A feature is located in a block when the block always appears in the artefacts t
 It is the Feature-specific heuristic with a post-processing. We use the information from constraints discovery and for each feature, we remove the blocks that are required from other blocks of this feature.
 
 ## Word Clouds feature location (Information retrieval)
-Term frequency and tf-idf based feature location that uses feature name and descriptions to map them to the blocks.
+Not open sourced yet, ask but4reuse@gmail.com
 
 ## Latent Semantic Indexing (beta) (Information retrieval)
 
@@ -75,7 +78,7 @@ Showing feature location results and the numbers correspond to the percentage of
 A graph where each node is an artefact and the edges have the weight of the similarity (0 to 1] of each pair of artefacts. For a given pair, no edge exists if the similarity is 0. In the current implementation the similarity is calculated as 1 - (the cardinality of the union of the elements of the two artefacts minus the cardinality of the intersection, divided by the number of elements of both artefacts). The graphXML file is created in a graphVisualisations folder in the artefactmodel path. Select Undirected graph when opening it with Gephi. Then you can select Force Atlas 2 layout and increase the edge weight influence. You can also change the size of the nodes by applying Ranking using the Elements attribute. Another graph is created using a weight for the edges calculated ignoring the elements that are common for all the variants.
 
 ## Word Clouds
-The word clouds of each Block using both term frequency and tf-idf.
+Not open sourced yet, ask but4reuse@gmail.com
 
 ## Formal Concepts Analysis visualisations
 Visualisation of the formal contexts (dot file to be opened with GraphViz).
