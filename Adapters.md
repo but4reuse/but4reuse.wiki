@@ -139,3 +139,9 @@
 * **Similarity:** The path to the root including array indexes
 * **Dependencies:** The parent element
 * **Construct:** A JSON file
+
+### Android applications
+Not open sourced, ask but4reuse@gmail.com
+
+### Ecore EMF models
+Not open sourced, ask but4reuse@gmail.com
