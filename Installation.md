@@ -20,4 +20,4 @@ Then click on Import existing projects and wait, then select all the plugins tha
 **Troubleshooting**
 - Most of the projects have errors: Check in Windows -> Preferences -> Java -> Compiler -> Compilance level. Set it to 1.7. Use a java 1.8 jdk
 - Some org.but4reuse.adapters.* projects have errors: Probably is because of missing plugins that are not included. Check [Adapters](Adapters) for information about specific adapters. If you are not interested in this artefact type you can just right click the project and click on Close Project. For example, for adapters.emf you will need EMF DiffMerge v0.3.
-- org.but4reuse.featuremodel.synthesis requires FeatureIDE. You can close this project or install FeatureIDE. Working with FeatureIDE v2.6.7, not tested with others.
+- org.but4reuse.featuremodel.synthesis requires FeatureIDE v3.0.0. You can close this project or install FeatureIDE.
