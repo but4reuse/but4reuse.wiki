@@ -5,8 +5,7 @@ We can import the features and their associations to configurations in the BUT4R
 Create a FeatureList model. Create an ArtefactModel. Right click anywhere in the FeatureList editor -> Load Resource... and load the ArtefactModel. Then, right click the FeatureList element -> Import FeatureIDE. Select the FeatureIDE feature model.
 
 ### Export. Create a FeatureIDE feature model from BUT4Reuse Blocks
-We can export the identified Blocks as FeatureIDE feature model:
-In the Visualiser Menu, Create Feature Model action. Select the destination file.
+See the User manual
 
 ### Export. Create FeatureIDE configurations from BUT4Reuse artefacts
 We can export the artefacts as FeatureIDE configurations where the features are the Blocks that exist in the artefact:
