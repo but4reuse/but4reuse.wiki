@@ -34,7 +34,7 @@
 
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [Tutorial](CVLExtractorTutorial).
 
-![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Automating the Extraction of Model-based Software Product Lines from Model Variants, ASE 2015 (to be presented)
+![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Automating the Extraction of Model-based Software Product Lines from Model Variants, ASE 2015
 
 ### In-Flight Entertainment system model variants
 [Download](https://dl.dropboxusercontent.com/u/9351006/tutorialife/IFESystemVariants.zip): Three variants of IFE projects. Each project contains a Capella model.
