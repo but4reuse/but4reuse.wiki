@@ -140,6 +140,16 @@
 * **Dependencies:** The parent element
 * **Construct:** A JSON file
 
+### Scratch games
+* **id:** scratch
+* **Plugin:** org.but4reuse.adapters.scratch
+* **Adaptable:** The JSON file of the game
+* **Elements:** ScratchElement
+* **Adapt:** It uses the JSON parser internally
+* **Similarity:** The path to the root including array indexes
+* **Dependencies:** The parent element
+* **Construct:** A complete sb2 file with the project.json and all the needed resources (images etc.)
+
 ### Android applications
 Not open sourced, ask but4reuse@gmail.com
 
