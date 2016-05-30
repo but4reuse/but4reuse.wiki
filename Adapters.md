@@ -31,8 +31,8 @@
 * **Adapt:** Pre-Order model traversal of containment relations
 * **Similarity:** EMF DiffMerge operations
 * **Dependencies:** Container dependency of classes, attributes and references. Referenced elements dependencies.
-* **Construct:** Use [CVLExtractor](CVLExtractor) to create CVL models. Extra plugin: org.but4reuse.adapters.emf.cvl
-* **Other:** Requires [EMF Diff/Merge v0.3](http://wiki.eclipse.org/EMF_DiffMerge) installation. [EMF Diff/Merge v0.3 download](http://wiki.eclipse.org/EMF_DiffMerge/Download#0.3.0_-_Luna_06.2F2014). Related documentation can be found as [research publication](Publications).
+* **Construct:** Use [CVLExtractorTutorial](CVLExtractorTutorial) to create CVL models. Extra plugin: org.but4reuse.adapters.emf.cvl
+* **Other:** Requires [EMF Diff/Merge v0.3](http://wiki.eclipse.org/EMF_DiffMerge) installation. 0.3 or greater. [EMF Diff/Merge v0.3 download](http://wiki.eclipse.org/EMF_DiffMerge/Download#0.3.0_-_Luna_06.2F2014). Related documentation can be found as [research publication](Publications). Check also [CVLExtractorTutorial](CVLExtractorTutorial) for installing the CVL plugin.
 
 ### Text lines
 * **id:** textlines
