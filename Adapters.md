@@ -81,11 +81,11 @@
 * **Plugin:** org.but4reuse.adapters.requirements
 * **Adaptable:** Requirements Interchange Format ([ReqIF](http://www.omg.org/spec/ReqIF/)) file
 * **Elements:** RequirementElement
-* **Adapt:** ReqIF model visitor with [ProR, Eclipse Requirements Management Framework](http://eclipse.org/rmf/pror/)
+* **Adapt:** ReqIF model visitor with [ProR, Eclipse Requirements Management Framework RMF](http://eclipse.org/rmf/pror/)
 * **Similarity:** WUP natural language comparison technique
 * **Dependencies:** None defined yet
 * **Construct:** Append the requirements to an empty file
-* **Other:** Requires the installation of ProR
+* **Other:** Requires the installation of RMF, update site http://download.eclipse.org/rmf/updates/releases
 
 ### Eclipse installations adapter
 * **id:** eclipse
