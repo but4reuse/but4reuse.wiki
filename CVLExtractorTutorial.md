@@ -12,7 +12,7 @@
 [Video 4: Using the Model-based Software Product Line: Deriving models from the BaseModel and the CVL model](https://dl.dropboxusercontent.com/u/9351006/videos/bankUML_4.htm)
 
 ### Tutorial instructions
-1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip)
+1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip). If the installation fails, unzip the update site and copy paste the plugins in the dropins folder of your eclipse.
 1. [Install EMF diffmerge v0.3](http://wiki.eclipse.org/EMF_DiffMerge/Download)
 1. Download the Banking system UML model variants project from our examples [(Examples)](Examples) and import the project in BUT4Reuse. The project contains an ArtefactModel that groups the three variants for the analysis.
 1. Perform the Feature Identification action from the ArtefactModel [(UserManual)](UserManual)
