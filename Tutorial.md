@@ -6,7 +6,7 @@ At the end of the tutorial you will learn how to use BUT4Reuse to
 * construct reusable assets
 * discover constraints
 
-[Watch the Video showing some of the steps below](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/splc15/data/Image.mp4)
+[Watch the Video showing some of the steps below](https://www.youtube.com/watch?v=w1D2ENb_TMs)
 
 ### The artefact variants
 Here we have four images created through the **_copy-paste-modify_** reuse paradigm. Credits of these images used here only for research purposes: http://deco-kun.deviantart.com/art/Hikari-Yagami-all-outfits-in-Pixel-304142452. Hikari Yagami belongs to Akiyoshi Hong and Toei Animation.
