@@ -2,4 +2,4 @@
 Check [CVLExtractorTutorial](CVLExtractorTutorial) for videos.
 
 ### Image variants
-[Video](http://pagesperso-systeme.lip6.fr/Tewfik.Ziadi/splc15/data/Image.mp4)
+[Video](https://www.youtube.com/watch?v=w1D2ENb_TMs)
