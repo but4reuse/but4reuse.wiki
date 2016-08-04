@@ -12,12 +12,12 @@ https://github.com/but4reuse/but4reuse.git    . No port is normally needed and n
 
 Then click on Import existing projects and wait, then select all the plugins that appear and they will appear in the Eclipse workspace.
 
-- Do not worry if some projects have errors, probably you do not need them (See Troubleshooting subsection).
+- Do not worry if some projects, or all of them have errors, a check the Troubleshooting subsection.
 - Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open containing the BUT4Reuse tool
 
 ![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/run.png)
 
 **Troubleshooting**
-- Most of the projects have errors: Check in Windows -> Preferences -> Java -> Compiler -> Compilance level. Set it to 1.7. Use a java 1.8 jdk
+- Most of the projects have errors: Check in Windows -> Preferences -> Java -> Compiler -> Compilance level. Set it to 1.7. Also, check that you are using Java 1.8 for example going to your operative system terminal and using the command "java -version". If you want to keep using in your system previous java versions, you can download Java 1.8 jre, and then add it going to Windows -> Preferences -> Java -> Installed JREs, then in Windows -> Preferences -> Plug-in Development -> Target platform, select the active target platform and click on the "Edit..." button, then in the Environment tab, do not select "Default JRE" but select "JRE name" and then the 1.8 version.
 - Some org.but4reuse.adapters.* projects have errors: Probably is because of missing plugins that are not included. Check [Adapters](Adapters) for information about specific adapters. If you are not interested in this artefact type you can just right click the project and click on Close Project. For example, for adapters.emf you will need EMF DiffMerge v0.3.
 - org.but4reuse.featuremodel.synthesis requires FeatureIDE v3.0.0. You can close this project or install FeatureIDE.
