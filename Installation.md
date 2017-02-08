@@ -1,7 +1,7 @@
-BUT4Reuse is built on Eclipse. Tested on Eclipse Kepler (4.3)
+BUT4Reuse is built on Eclipse. Tested on Eclipse Neon (4.6)
 
-- Download eclipse kepler modeling distribution
-http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
+- Download eclipse neon modeling distribution
+http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon2
 - Download BUT4Reuse plugins. Use a git client to get them. Clone URI https://github.com/but4reuse/but4reuse.git , this way you will be able to easily update the frequent changes. Cloning a remote project is easy with EGit (Eclipse support for git), click on File -> Import, Git -> Projects from Git and then Clone URI
 
 ![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/import.png)
