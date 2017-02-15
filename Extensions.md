@@ -34,9 +34,10 @@ A feature is located in a block when the block always appears in the artefacts t
 It is the Feature-specific heuristic with a post-processing. We use the information from constraints discovery and for each feature, we remove the blocks that are required from other blocks of this feature.
 
 ## Latent Semantic Indexing (beta) (Information retrieval)
+This tries to associate feature names and descriptions with the terms that appears in the elements of the Blocks. In preferences you can select the number of used terms, or the percentage of terms.
 
 ## Relational Contexts, Formal Concept Analysis-based feature location (beta)
-
+We create a formal context with features and blocks. We calculate the concepts and then, for each concept we check if it has features and blocks together.
 
 
 # Constraints discovery
