@@ -7,14 +7,14 @@ This is the default implementation. Based on: Tewfik Ziadi, Luz Frias, Marcos Au
 
 All the blocks are disjoint among them. They are ordered by the number of artefacts that contains each block. This way Block 0 uses to be the common (or the most common) set of Elements found in the artefacts while the last blocks uses to be the Elements that are specific for some artefact.
 
+## Formal Concepts
+This is an implementation based on Formal Concept Analysis. Each concept identified in the set of artefacts will be a Block. After formal concepts calculation, the concepts are sorted by their frequency in the artefacts.
+
 ## Similar Elements
 Each Element is a Block. This is the lowest level of granularity for the blocks.
 
-## Formal Concepts
-This is an implementation based on Formal Concept Analysis. After formal concepts calculation, the concepts are sorted by their frequency in the artefacts.
 
-## Interdependent Elements and structural splitting
-Not open sourced yet, ask but4reuse@gmail.com
+
 
 # Feature location
 
@@ -33,9 +33,6 @@ A feature is located in a block when the block always appears in the artefacts t
 ## Non conservative Feature-specific heuristic 
 It is the Feature-specific heuristic with a post-processing. We use the information from constraints discovery and for each feature, we remove the blocks that are required from other blocks of this feature.
 
-## Word Clouds feature location (Information retrieval)
-Not open sourced yet, ask but4reuse@gmail.com
-
 ## Latent Semantic Indexing (beta) (Information retrieval)
 
 ## Relational Contexts, Formal Concept Analysis-based feature location (beta)
@@ -45,12 +42,12 @@ Not open sourced yet, ask but4reuse@gmail.com
 # Constraints discovery
 
 ## Structural binary relations constraints
-It check Requires and Excludes constraints for each combination of two blocks. Explained at [SPLC2015](SPLC2015).
+It check Requires and Excludes constraints for each combination of two blocks.
 
 ## Apriori association rules
-Association rule learning based on the presence of the blocks in the artefacts.
+Association rule learning based on the presence of the blocks in the artefacts. A folder named dataMining is created.
 
-## Concept lattices
+## Formal Concept Analysis, Concept lattices
 Analysis of concept lattices from formal concept analysis to discover requires and excludes constraints.
 
 # Visualisation
