@@ -22,10 +22,13 @@ Each Element is a Block. This is the lowest level of granularity for the blocks.
 A feature is located in a block when the block always appears in the artefacts that implements this feature, and it never appears in any artefact that does not implement this feature.
 
 ## SFS and shared term
+We apply SFS and then, for each association between feature and block, we keep, for this feature, only the elements of the block that have at least one term shared with the feature.
 
 ## SFS and term frequency
+We apply SFS and then all the features assigned to a block compete for the block elements. For each element, the feature with highest term frequency for this element will get it.
 
 ## SFS and tf-idf
+We apply SFS and then all the features assigned to a block compete for the block elements. We calculate the tf-idf of the features and then, for each element, the feature with highest tf-idf for this element will get it.
 
 ## Feature-specific heuristic
 A feature is located in a block when the block always appears in the artefacts that implements this feature.
@@ -35,10 +38,6 @@ It is the Feature-specific heuristic with a post-processing. We use the informat
 
 ## Latent Semantic Indexing (beta) (Information retrieval)
 This tries to associate feature names and descriptions with the terms that appears in the elements of the Blocks. In preferences you can select the number of used terms, or the percentage of terms.
-
-## Relational Contexts, Formal Concept Analysis-based feature location (beta)
-We create a formal context with features and blocks. We calculate the concepts and then, for each concept we check if it has features and blocks together.
-
 
 # Constraints discovery
 
