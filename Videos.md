@@ -1,3 +1,6 @@
+### General presentation video
+[Video](https://www.youtube.com/watch?v=pa62Yc9LWyk)
+
 ### Model variants
 Check [CVLExtractorTutorial](CVLExtractorTutorial) for videos.
 
