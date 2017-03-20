@@ -3,9 +3,9 @@
 ## From model variants to a model-based software product line
 
 ### Videos
-[Video 1: Analyzing, for each model variant, the Elements and the dependencies between Elements](tutorials/umlTutorial/videos/bankUML_1.htm)
+[Video 1: Analyzing, for each model variant, the Elements and the dependencies between Elements](tutorials/umlTutorial/videos/bankUML_1.html)
 
-[Video 2: Feature identification and structural constraints discovery](tutorials\umlTutorial\videos\bankUML_2.htm)
+[Video 2: Feature identification and structural constraints discovery](tutorials\umlTutorial\videos\bankUML_1.html)
 
 [Video 3: Extracting the BaseModel and the CVL model](tutorials\umlTutorial\videos\bankUML_3.htm)
 
