@@ -4,7 +4,7 @@ The BUT4Reuse perspective in the Eclipse IDE will allow you quick access to BUT4
 
 Window -> Open perspective -> Other... -> BUT4Reuse
 
-![](https://dl.dropboxusercontent.com/u/9351006/usermanual/perspective.png)
+[[/userManual/perspective.png]]
 
 ### BUT4Reuse preferences
 These preferences allow you to select the algorithms that you will want to use as well as their configuration.
@@ -18,7 +18,7 @@ File -> New... -> Other... -> General -> Project.
 
 If the BUT4Reuse perspective is active you can access the creation wizard directly
 
-![](https://dl.dropboxusercontent.com/u/9351006/usermanual/new.png)
+[[/userManual/new.png]]
 
 ### Create an ArtefactModel
 File -> New... -> Other... -> BUT4Reuse -> ArtefactModel.
