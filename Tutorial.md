@@ -13,7 +13,7 @@ Here we have four images created through the **_copy-paste-modify_** reuse parad
 
 Variant 1 | Variant 2 | Variant 3 | Variant 4
 ----|------|------|----
-![Variant1](tutorial/tutorialImages/1.png) | ![Variant2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/2.png)  | ![Variant3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/3.png) | ![Variant4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/4.png)
+![Variant1](/tutorials/imagesTutorial/1.png) | ![Variant2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/2.png)  | ![Variant3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/3.png) | ![Variant4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/4.png)
 
 We use images as illustrative example but it can be source code, requirements, configurations files etc.
 
