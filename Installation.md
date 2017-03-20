@@ -4,18 +4,18 @@ BUT4Reuse is built on Eclipse. Tested on Eclipse Neon (4.6)
 http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon2
 - Download BUT4Reuse plugins. Use a git client to get them. Clone URI https://github.com/but4reuse/but4reuse.git , this way you will be able to easily update the frequent changes. Cloning a remote project is easy with EGit (Eclipse support for git), click on File -> Import, Git -> Projects from Git and then Clone URI
 
-![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/import.png)
+[[/installation/import.png]]
 
 https://github.com/but4reuse/but4reuse.git    . No port is normally needed and no user and password is needed.
 
-![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/git.png)
+[[/installation/git.png]]
 
 Then click on Import existing projects and wait, then select all the plugins that appear and they will appear in the Eclipse workspace.
 
 - Do not worry if some projects, or all of them have errors, a check the Troubleshooting subsection.
 - Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open containing the BUT4Reuse tool
 
-![](https://dl.dropboxusercontent.com/u/9351006/but4reuse/installation/run.png)
+[[/installation/run.png]]
 
 **Troubleshooting**
 - Most of the projects have errors: Check in Windows -> Preferences -> Java -> Compiler -> Compilance level. Set it to 1.7. Also, check that you are using Java 1.8 for example going to your operative system terminal and using the command "java -version". If you want to keep using in your system previous java versions, you can download Java 1.8 jre, and then add it going to Windows -> Preferences -> Java -> Installed JREs, then in Windows -> Preferences -> Plug-in Development -> Target platform, select the active target platform and click on the "Edit..." button, then in the Environment tab, do not select "Default JRE" but select "JRE name" and then the 1.8 version.
