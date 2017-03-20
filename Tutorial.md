@@ -13,7 +13,7 @@ Here we have four images created through the **_copy-paste-modify_** reuse parad
 
 Variant 1 | Variant 2 | Variant 3 | Variant 4
 ----|------|------|----
-![Variant1](/tutorials/imagesTutorial/1.png) | ![Variant2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/2.png)  | ![Variant3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/3.png) | ![Variant4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/4.png)
+[[/tutorials/imagesTutorial/1.png]] | [[/tutorials/imagesTutorial/2.png]]  | [[/tutorials/imagesTutorial/3.png]] | [[/tutorials/imagesTutorial/4.png]]
 
 We use images as illustrative example but it can be source code, requirements, configurations files etc.
 
@@ -40,7 +40,7 @@ We can see how each image is decomposed in Pixel elements containing its positio
 1. In the ArtefactModel editor, select the ArtefactModel element (the root) and select "Feature identification".
 1. Again, we will be asked for the Adapter to use and we will select only the Images adapter. Click OK.
 
-![featureidentification](https://dl.dropboxusercontent.com/u/9351006/tutorial1/featureidentification.png)
+[[/tutorials/imagesTutorial/featureidentification.png]]
 
 ### Visualisations
 The results of the analysis are ready for inspection after launching feature identification
@@ -49,7 +49,7 @@ The results of the analysis are ready for inspection after launching feature ide
 1. Click in the header of any of the 4 bars to show the Elements of a variant enriched with the Block color associated to each of the Elements.
 1. You can click also in the "Show Elements" of the Visualiser Menu View to show the Elements of each Block.
 
-![blocksonartefacts](https://dl.dropboxusercontent.com/u/9351006/tutorial1/blocksonartefacts.png)
+[[/tutorials/imagesTutorial/blocksonartefacts.png]]
 
 In the case of images, we cannot guess what is the meaning of these Elements until we don't see the pixels themselves in an image. So we will construct the Blocks.
 
@@ -58,13 +58,13 @@ In the case of images, we cannot guess what is the meaning of these Elements unt
 
 Block 0 | Block 1 | Block 2 | Block 3 | Block 4 | Block 5 | Block 6
 ----|------|------|------|------|------|----
-![block0](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block0.png)| ![block1](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block1.png)| ![block2](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block2.png)| ![block3](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block3.png)| ![block4](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block4.png)| ![block5](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block5.png)| ![block6](https://dl.dropboxusercontent.com/u/9351006/tutorial1/block6.png)
+[[/tutorials/imagesTutorial/block0.png]] | [[/tutorials/imagesTutorial/block1.png]] | [[/tutorials/imagesTutorial/block2.png]] | [[/tutorials/imagesTutorial/block3.png]] | [[/tutorials/imagesTutorial/block4.png]] | [[/tutorials/imagesTutorial/block5.png]] | [[/tutorials/imagesTutorial/block6.png]]
 
 You can further play and create a new artefact variant by composing the identified Blocks. For this, in the Visualiser Menu View, deselect all the Blocks but keep checked Block 0, 1, 4 and 6. Then click in the "Construct" action and introduce the URI of the project again.
 
 New composed variant |
 ----|
-![NewVariant](https://dl.dropboxusercontent.com/u/9351006/tutorial1/new.png)|
+[[/tutorials/imagesTutorial/new.png]] |
 
 ### Constraints discovery
 1. Window -> Show View -> Other... -> BUT4Reuse -> Constraints discovery
@@ -86,11 +86,11 @@ The results will be:
 If feature IDE is installed you can export the feature model.
 
 1. Click in "Create feature model" of the Visualiser Menu View. Select the output folder. After block names modification the result is as following: 
-![blocksonartefacts](https://dl.dropboxusercontent.com/u/9351006/tutorial1/featuremodel.png)
+[[/tutorials/imagesTutorial/featuremodel.png]]
 
 ### Exercise
 Add a new variant to the artefact model and repeat the process
 
 Variant 5 |
 ----|
-![Variant](https://dl.dropboxusercontent.com/u/9351006/tutorial1/5.png)|
+[[/tutorials/imagesTutorial/5.png]] |
