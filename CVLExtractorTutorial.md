@@ -3,13 +3,13 @@
 ## From model variants to a model-based software product line
 
 ### Videos
-[Video 1: Analyzing, for each model variant, the Elements and the dependencies between Elements](tutorials/umlTutorial/videos/bankUML_1.html)
+[Video 1: Analyzing, for each model variant, the Elements and the dependencies between Elements](https://rawgit.com/wiki/but4reuse/but4reuse/tutorials/umlTutorial/videos/bankUML_1.html)
 
-[Video 2: Feature identification and structural constraints discovery](tutorials\umlTutorial\videos\bankUML_1.html)
+[Video 2: Feature identification and structural constraints discovery](https://rawgit.com/wiki/but4reuse/but4reuse/tutorials/umlTutorial/videos/bankUML_2.htm)
 
-[Video 3: Extracting the BaseModel and the CVL model](tutorials\umlTutorial\videos\bankUML_3.htm)
+[Video 3: Extracting the BaseModel and the CVL model](https://rawgit.com/wiki/but4reuse/but4reuse/tutorials/umlTutorial/videos/bankUML_3.htm)
 
-[Video 4: Using the Model-based Software Product Line: Deriving models from the BaseModel and the CVL model](tutorials\umlTutorial\videos\bankUML_4.htm)
+[Video 4: Using the Model-based Software Product Line: Deriving models from the BaseModel and the CVL model](https://rawgit.com/wiki/but4reuse/but4reuse/tutorials/umlTutorial/videos/bankUML_4.htm)
 
 ### Tutorial instructions
 1. Install BUT4Reuse [(Instructions)](Installation) and install the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip). If the installation fails, unzip the update site and copy paste the plugins in the dropins folder of your eclipse.
