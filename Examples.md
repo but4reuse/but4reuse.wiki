@@ -2,7 +2,7 @@
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/64x64/apps/java.png)
 
 ### Notepad variants in Java
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/example_Notepad.zip): This example contains 8 variants of Java programs regarding a Notepad application. It contains a BUT4Reuse artefact model and its feature list to launch feature identification and location.
+[Download](variantExamples/example_Notepad.zip): This example contains 8 variants of Java programs regarding a Notepad application. It contains a BUT4Reuse artefact model and its feature list to launch feature identification and location.
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: These variants are generated from FeatureHouse examples.
 
@@ -19,7 +19,7 @@
 ![](https://cdn0.iconfinder.com/data/icons/customicondesign-office6-shadow/64/question-type-drag-drop.png)
 
 ### Superheroes graph variants
-[Download](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/exampleGraphs.zip): Three variants in graphML format. Artefact model and feature list included.
+[Download](variantExamples/exampleGraphs.zip): Three variants in graphML format. Artefact model and feature list included.
 
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [Tutorial](SuperheroesTutorial).
 
@@ -30,21 +30,21 @@
 ![](https://cdn0.iconfinder.com/data/icons/customicondesign-office6-shadow/64/question-type-multiple-correct.png)
 
 ### Banking System UML model variants
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/bankingSystemsUML.zip): This example contains 3 variants of UML models regarding a Banking system.
+[Download](variantExamples/bankingSystemsUML.zip): This example contains 3 variants of UML models regarding a Banking system.
 
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [Tutorial](CVLExtractorTutorial).
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Automating the Extraction of Model-based Software Product Lines from Model Variants, ASE 2015
 
 ### In-Flight Entertainment system model variants
-[Download](https://dl.dropboxusercontent.com/u/9351006/tutorialife/IFESystemVariants.zip): Three variants of IFE projects. Each project contains a Capella model.
+[Download](variantExamples/IFESystemVariants.zip): Three variants of IFE projects. Each project contains a Capella model.
 
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [Tutorial](IFETutorial).
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Automating the Extraction of Model-based Software Product Lines from Model Variants, ASE 2015 (to be presented)
 
 ### Vending Machines SCT model variants
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/VendingMachines_SCT.zip): This example contains 6 variants of SCT models, to be opened with [Yakindu Statecharts](http://statecharts.org/). It also contains a feature list for feature location. [Download](https://dl.dropboxusercontent.com/u/9351006/examples/org.eclipse.emf.diffmerge.sct.zip) also an example of an specialization of the EMF diff/merge policy for SCT models. 
+[Download](variantExamples/VendingMachines_SCT.zip): This example contains 6 variants of SCT models, to be opened with [Yakindu Statecharts](http://statecharts.org/). It also contains a feature list for feature location. [Download](variantExamples/org.eclipse.emf.diffmerge.sct.zip) also an example of an specialization of the EMF diff/merge policy for SCT models. 
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Identifying and Visualising Commonality and Variability in Model Variants, ECMFA 2014
 
@@ -62,4 +62,4 @@ Check [these instructions](SPLC2015#reproducing-the-eclipse-case-study) about do
 ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/16/519586-083_Music-64.png)
 
 ### 12 Variations by Mozart (K265)
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/Mozart_12_Variations_K265.zip): 12 Variations by Mozart (K265). To be used with the Music scores adapter. The files are [MusicXML](http://www.musicxml.com/) files to be opened with [MuseScore](http://www.musescore.com/).
+[Download](variantExamples/Mozart_12_Variations_K265.zip): 12 Variations by Mozart (K265). To be used with the Music scores adapter. The files are [MusicXML](http://www.musicxml.com/) files to be opened with [MuseScore](http://www.musescore.com/).
