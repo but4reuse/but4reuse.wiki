@@ -6,11 +6,13 @@ http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon2
 
 [[/installation/import.png]]
 
-https://github.com/but4reuse/but4reuse.git    . No port is normally needed and no user and password is needed.
+https://github.com/but4reuse/but4reuse.git    . No port is normally needed and no user and password are needed.
 
 [[/installation/git.png]]
 
 Then click on Import existing projects and wait, then select all the plugins that appear and they will appear in the Eclipse workspace.
+
+Alternatively, if you don't want to use git, you can download all the repository as a zip file https://github.com/but4reuse/but4reuse/archive/master.zip and then import the projects in Eclipse.
 
 - Do not worry if some projects, or all of them have errors, a check the Troubleshooting subsection.
 - Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open containing the BUT4Reuse tool
