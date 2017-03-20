@@ -2,7 +2,7 @@
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/64x64/apps/java.png)
 
 ### Notepad variants in Java
-[Download](https://dl.dropboxusercontent.com/u/9351006/examples/example_Notepad.zip): This example contains 8 variants of Java programs regarding a Notepad application. It contains a BUT4Reuse artefact model and its feature list to launch feature identification and location.
+[Download](/variantExamples/example_Notepad.zip): This example contains 8 variants of Java programs regarding a Notepad application. It contains a BUT4Reuse artefact model and its feature list to launch feature identification and location.
 
 ![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: These variants are generated from FeatureHouse examples.
 
