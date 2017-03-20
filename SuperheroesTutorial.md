@@ -4,7 +4,7 @@ Graphs are extensively used in Software Engineering. One of the usages is to rep
 
 * We consider these three variants of superheroes and the graphs that represents their state transition systems
 
-![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroes.jpg)
+[[/tutorials/graphsTutorial/superheroes.jpg]]
 
 * Download the superheroes project from the [Examples](Examples) and import the exampleGraphs project that contains the three variants in graphML format. The graphs adapter support GML and graphML formats which can be opened and manipulated using, for example, the tool Gephi (gephi.org).
 
@@ -49,14 +49,14 @@ E: id=3 fromTo=s3->s2, edgeLabel=retrieveWeapon
 
 1. You can click on the bars of the Visualiser view to see the Elements of each of the variants and their correspondence to blocks.
 
-![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroeselements.png)
+[[/tutorials/graphsTutorial/superheroeselements.png]]
 
 * In the Show Elements dialog for each block, you can also change the name of the blocks. Put names to each of the blocks according to the elements it contains.
 
 ### Construct
 We are going to construct the 150% state transition system. The 150% model is called to the model that represents the behavior of all possible variants.
 
-![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroes150.jpg)
+[[/tutorials/graphsTutorial/superheroes150.jpg]]
 
 1. Select all the Blocks on the _Visualiser Menu_ and click on the _Construct_ button. A graphml file will be created with all the nodes and edges.
 
@@ -68,7 +68,7 @@ We are going to construct the 150% state transition system. The 150% model is ca
 ### Feature location
 * Let's consider that the feature model for superheroes is previously known. It is presented in the following figure. Now we want to know, which Elements corresponds to each feature.
 
-![](https://dl.dropboxusercontent.com/u/9351006/tutorialGraphs/superheroesfm.jpg)
+[[/tutorials/graphsTutorial/superheroesfm.jpg]]
 
 1. Open the superheroes.featurelist and select one of the features. In the properties view, you can see, for each feature, the variants that implements this feature.
 
