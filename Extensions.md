@@ -57,8 +57,11 @@ Information about the artefacts, the blocks and the features. Includes computati
 ## Constraints textual visualisation
 The identified constraints and the reasons.
 
-## Graphs visualisations of Blocks and Elements
-Creates graphXML files to show Element dependencies and Block constraints. The graphs are created in a graphVisualisations folder in the artefactmodel path.
+## Graphs visualisations of Elements
+Creates graphXML files to show all the Elements and their dependencies. Each element contains information about the blocks and artefacts. The graph is created in a graphVisualisations folder in the artefactmodel path.
+
+## Graphs visualisations of Blocks
+Creates graphXML files to show all the Blocks and the identified constraints between them. The graph is created in a graphVisualisations folder in the artefactmodel path.
 
 ## Visualiser: Block Elements on Artefacts
 Each bar is an artefact and the stripes are the Elements ordered as returned by the adapter.
