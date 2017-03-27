@@ -9,8 +9,8 @@ We recommend to have followed the UML variants tutorial before completing this t
 
 ## Tutorial instructions
 ### Setting up
-1. [Download Capella 0.8.1](http://polarsys.org/capella/download.html)
-1. Launch Capella 0.8.1 and install there the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip)
+1. [Download Capella 0.8.1](http://polarsys.org/capella/download.html). Look for Download Archive.
+1. Launch Capella 0.8.1 and install there the [CVL Tool](http://www.omgwiki.org/variability/doku.php?id=cvl_tool_from_sintef) through its [archived update site zip file](http://files.modelbased.net/tools/cvl/update/CVL_UpdateSite_Offline_20110803.zip) This seems to be deleted, ask them or us to get it.
 1. Install BUT4Reuse [(Instructions)](Installation)
 1. In BUT4Reuse, create an Eclipse _target platform_ (Window -> Preferences -> Plug-In Development -> Target Platform) and add Capella as Installation, set this target platform as the active one.
 1. Due to Eclipse versions incompatibility issues: Comment this line of code at the plugins *.editor: saveOptions.put(Resource.OPTION_LINE_DELIMITER, Resource.OPTION_LINE_DELIMITER_UNSPECIFIED);
