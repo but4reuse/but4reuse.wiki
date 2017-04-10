@@ -1,5 +1,13 @@
-BUT4Reuse is built on Eclipse. Tested on Eclipse Neon (4.6)
 
+
+### Easy installation
+BUT4Reuse is built on Eclipse. Tested on Eclipse Neon (4.6) with Java 1.8
+
+Use the Eclipse Update site
+
+https://raw.githubusercontent.com/but4reuse/but4reuse/master/release/org.but4reuse.site/site.xml
+
+### Download all projects and run BUT4Reuse from the source code (core, experimental and tests)
 - Download eclipse neon modeling distribution
 http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon2
 - Download BUT4Reuse plugins. Use a git client to get them. Clone URI https://github.com/but4reuse/but4reuse.git , this way you will be able to easily update the frequent changes. Cloning a remote project is easy with EGit (Eclipse support for git), click on File -> Import, Git -> Projects from Git and then Clone URI
