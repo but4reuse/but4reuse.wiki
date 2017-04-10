@@ -7,7 +7,7 @@ Use the Eclipse Update site.
 
 Select the text of this link and drag and drop it in your Eclipse installation.
 
-https://raw.githubusercontent.com/but4reuse/but4reuse/master/release/org.but4reuse.site/site.xml
+`https://raw.githubusercontent.com/but4reuse/but4reuse/master/release/org.but4reuse.site/site.xml`
 
 Otherwise, in your Eclipse installation, select Help -> Install New Software.
 
@@ -18,11 +18,11 @@ Then click on the "Add" button
 [[/installation/add.png]]
 
 Enter a Name (the name is not important) and the following http
-https://raw.githubusercontent.com/but4reuse/but4reuse/master/release/org.but4reuse.site/site.xml
+`https://raw.githubusercontent.com/but4reuse/but4reuse/master/release/org.but4reuse.site/site.xml`
 
 [[/installation/window.png]]
 
-Select the Bottom-Up Technologies for Reuse feature and be sure that it is checked the option "Contact all update sites during install to find required software"
+Select the Bottom-Up Technologies for Reuse feature and be sure that the option "Contact all update sites during install to find required software" is checked.
 
 [[/installation/window2.png]]
 
