@@ -46,7 +46,7 @@
 
 ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [Tutorial](IFETutorial).
 
-![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Automating the Extraction of Model-based Software Product Lines from Model Variants, ASE 2015 (to be presented)
+![](https://cdn2.iconfinder.com/data/icons/humano2/32x32/actions/gtk-stock-book.png) Citation and more info: Automating the Extraction of Model-based Software Product Lines from Model Variants, ASE 2015
 
 ### Vending Machines SCT model variants
 [Download](variantExamples/VendingMachines_SCT.zip): This example contains 6 variants of SCT models, to be opened with [Yakindu Statecharts](http://statecharts.org/). It also contains a feature list for feature location. [Download](variantExamples/org.eclipse.emf.diffmerge.sct.zip) also an example of an specialization of the EMF diff/merge policy for SCT models. 
