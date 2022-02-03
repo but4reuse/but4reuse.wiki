@@ -1,7 +1,5 @@
 Welcome to the BUT4Reuse wiki!
 
-* ![](https://cdn3.iconfinder.com/data/icons/free-social-icons/67/twitter_circle_color-32.png) [**twitter.com/but4reuse**](https://twitter.com/but4reuse). Follow the latest news about BUT4Reuse.
-
 * ![](https://cdn0.iconfinder.com/data/icons/small-n-flat/24/678126-box-in-32.png) [**Installation  instructions**](Installation): Proceed with the installation
 
 * ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/tutorials.png) [**Quick start!**](Tutorial): Follow the simple and illustrative first tutorial.
@@ -14,7 +12,7 @@ Welcome to the BUT4Reuse wiki!
 
 * ![](https://cdn1.iconfinder.com/data/icons/CrystalClear/32x32/apps/warehause.png)[**Variant Examples**](Examples): To be used as example of BUT4Reuse functionalities
 
-* ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/32/519790-100_Pressure_Reading-32.png) [**Benchmarks**](Benchmarks): A feature location benchmark for software families using Eclipse variants
+* ![](https://cdn2.iconfinder.com/data/icons/freecns-cumulus/32/519790-100_Pressure_Reading-32.png) [**Benchmarks**](Benchmarks): Feature localization benchmarks with ground-truth and metrics calculation
 
 * [**Available Adapters**](Adapters): Ready to use support for several Artefact types
 
